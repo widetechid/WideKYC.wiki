@@ -1,1 +1,1 @@
-Welcome to the WideKYC Documentation Wiki!
+WideKYC Documentation Wiki!
