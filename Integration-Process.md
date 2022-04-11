@@ -23,8 +23,7 @@ a. Configure the maven repository
 Add the following maven repository configuration to the build.gradle file that is in your project root directory.
 
     maven {
-         setAllowInsecureProtocol(true)
-         url 'http://10.240.39.141/nexus/repository/maven-releases'
+         url 'https://rpt.primecash.co.id/nexus/repository/maven-releases/'
     }
 
 b. Add the SDK dependency 
