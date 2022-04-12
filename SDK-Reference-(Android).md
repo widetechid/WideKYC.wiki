@@ -22,21 +22,21 @@ The WKYCConstants class is used to provide some constant values, which are used 
 | PROCESSED_IMAGE_PATH      | String      |  Standard WKYCResponse key that is used to represent processed image file path.    |
 | LANG_EN                   | String      |  Standard LOCALE key that is used to represent the English language.   |
 | LANG_ID                   | String      |  Standard LOCALE key that is used to represent the Indonesian language. |
-| PRODUCT                   | String      |  Standard key that is used to represent target product, which is used to initialize the WideKYC SDK. |
+| PRODUCT                   | String      |  Standard key that is used to represent the target product, which is used to initialize the WideKYC SDK. |
 | TRX_ID                    | String      |  Standard WKYCResponse key that is used to represent the transaction id of the current process. |
 | META_INFO                 | String      |  Standard key that is used to represent device meta info, which is used to initialize the WideKYC SDK. |
 | SERVICE_LEVEL             | String      |  Standard key that is used to represent service level, which is used to initialize the WideKYC SDK. |
-| PASSIVE_LIVENESS          | String      |  Id Validation non UI.             |
-| ID_RECOGNIZE              | String      |  Id Validation non UI.             |
-| ID_VALIDATION             | String      |  Id Validation non UI.             |
-| REAL_ID                   | String      |  Id Validation non UI.             |
-| SL_PASSIVE_LIVENESS_MED   | String      |  Id Validation non UI.             |
-| SL_PASSIVE_LIVENESS_ADV   | String      |  Id Validation non UI.             |
-| SL_ID_RECOGNIZE_ENT       | String      |  Id Validation non UI.             |
-| SL_ID_RECOGNIZE_MED       | String      |  Id Validation non UI.             |
-| SL_ID_RECOGNIZE_ADV       | String      |  Id Validation non UI.             |
-| SL_ID_VALIDATION_UI       | String      |  Id Validation non UI.             |
-| SL_ID_VALIDATION_API      | String      |  Id Validation non UI.             |
+| PASSIVE_LIVENESS          | String      |  Standard key that is used to represent Passive Liveness product type:`00`. |
+| ID_RECOGNIZE              | String      |  Standard key that is used to represent ID Recognize product type:`01`. |
+| ID_VALIDATION             | String      |  Standard key that is used to represent ID Validation product type:`02`. |
+| REAL_ID                   | String      |  Standard key that is used to represent Real ID product type:`03`. |
+| SL_PASSIVE_LIVENESS_MED   | String      |  Standard key that is used to represent Passive Liveness Medium service level:`62000`. |
+| SL_PASSIVE_LIVENESS_ADV   | String      |  Standard key that is used to represent Passive Liveness Advanced service level:`62001`. |
+| SL_ID_RECOGNIZE_ENT       | String      |  Standard key that is used to represent ID Recognize Entry service level:`62010`. |
+| SL_ID_RECOGNIZE_MED       | String      |  Standard key that is used to represent ID Recognize Entry service level:`62011`. |
+| SL_ID_RECOGNIZE_ADV       | String      |  Standard key that is used to represent ID Recognize Entry service level:`62012`. |
+| SL_ID_VALIDATION_UI       | String      |  Standard key that is used to represent ID Validation UI service level:`62020`. |
+| SL_ID_VALIDATION_API      | String      |  Standard key that is used to represent ID Recognize API service level:`62021`. |
 | ID_NIK                    | String      |  Id Validation non UI.             | 
 | ID_NAME                   | String      |  Id Validation non UI.             |
 | ID_BIRTHDATE              | String      |  Id Validation non UI.             |  
