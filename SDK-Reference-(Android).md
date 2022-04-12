@@ -16,16 +16,16 @@ The WKYCConstants class is used to provide some constant values, which are used 
 ###  Fields
 
 | Field name                | Data type   | Description                        |
-| :-----------------------: |:-----------:| :---------------------------------:|
-| LOCALE                    | String      |  Medium liveness validation.       |
-| UI_CONFIG_PATH            | String      |  Advanced liveness validation.     |
-| PROCESSED_IMAGE_PATH      | String      |  Entry Id Recognize validation.    |
-| LANG_EN                   | String      |  Medium Id Recognize validation.   |
-| LANG_ID                   | String      |  Advanced Id Recognize validation. |
-| PRODUCT                   | String      |  Id Validation with UI.            |
-| TRX_ID                    | String      |  Id Validation non UI.             |
-| META_INFO                 | String      |  Id Validation non UI.             |
-| SERVICE_LEVEL             | String      |  Id Validation non UI.             |
+| ----------------------- |-----------| ---------------------------------|
+| LOCALE                    | String      |  Standard clientConfig key that is used to represent active language, which is used by the WideKYC SDK. optional parameters of WKYCRequest Class        |
+| UI_CONFIG_PATH            | String      |  Standard clientConfig key that is used to represent the UI configuration file path.     |
+| PROCESSED_IMAGE_PATH      | String      |  Standard WKYCResponse key that is used to represent processed image file path.    |
+| LANG_EN                   | String      |  Standard LOCALE key that is used to represent the English language.   |
+| LANG_ID                   | String      |  Standard LOCALE key that is used to represent the Indonesian language. |
+| PRODUCT                   | String      |  Standard key that is used to represent target product, which is used to initialize the WideKYC SDK. |
+| TRX_ID                    | String      |  Standard WKYCResponse key that is used to represent the transaction id of the current process. |
+| META_INFO                 | String      |  Standard key that is used to represent device meta info, which is used to initialize the WideKYC SDK. |
+| SERVICE_LEVEL             | String      |  Standard key that is used to represent service level, which is used to initialize the WideKYC SDK. |
 | PASSIVE_LIVENESS          | String      |  Id Validation non UI.             |
 | ID_RECOGNIZE              | String      |  Id Validation non UI.             |
 | ID_VALIDATION             | String      |  Id Validation non UI.             |
