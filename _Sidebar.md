@@ -4,4 +4,5 @@
 - [Integration Process](Integration-Process)
 
 **References**
-- [SDK Reference](SDK-Reference)
+- [SDK Reference (Android)](SDK-Reference-(Android))
+- [SDK Reference (iOS)](SDK-Reference-(iOS))
