@@ -1,11 +1,13 @@
 This wiki contains references for the Android SDK
 
-## Contents
+# Contents
 
 - [WKYCConstants](#WKYCConstants)
 
-##  WKYCConstants
-public class WKYCConstants extends Object
+***
+
+#  WKYCConstants
+`public class WKYCConstants extends Object`
 
 java.lang.Object 
 
@@ -13,7 +15,7 @@ java.lang.Object
 
 The WKYCConstants class is used to provide some constant values, which are used as keys for setting up the SDK input fields in all of the KYC processes.
 
-###  Fields
+##  Fields
 
 | Field name                | Data type   | Description                        |
 | ----------------------- |-----------| ---------------------------------|
@@ -46,6 +48,82 @@ The WKYCConstants class is used to provide some constant values, which are used 
 | ID_IMAGE                  | String      |  Standard key that is used to represent ID Image, which is used by the WKYCID.       | 
 | PASSIVE_LIVENESS_IMAGE    | String      |  Standard key that is used to represent Selfie Image, which is used by the WKYCID.       | 
 
+## Methods
+_N/A_
 
-### Methods
-N/A
+***
+
+#  WKYC
+`public class WKYC extends Object`
+
+java.lang.Object 
+
+      ↳  com.wide.mobile.widekyc.api.WKYC
+
+This class provides static utility methods for generating meta information, and a helper to start WideKYC SDK.  
+
+##  Fields
+_N/A_
+
+## Methods
+### 1. getMetaInfo
+`public static String getMetaInfo(Context context)` 
+
+Generates WideKYC SDK meta-information, which is used for server-side transaction initialization.
+
+**Parameters** 
+
+| Parameter name          | Data type   | Description                        |
+| ----------------------- |-------------| -----------------------------------|
+| context                 | Context     |  Specifies the context of the application package that implements this class.        |
+
+
+**Returns** 
+
+The WideKYC SDK meta information.
+
+**Throws**
+
+_N/A_
+
+### 2. getInstance
+`public static WKYC getInstance()` 
+
+Returns the `WKYC` instance.
+
+**Parameters** 
+
+_N/A_
+
+**Returns** 
+
+| Data type   | Description              |
+|-------------| -------------------------|
+| WKYC        |  The WKYC instance.      |
+
+**Throws**
+
+_N/A_
+
+### 3. start
+`public void start(WKYCRequest request, WKYCCallback callback)` 
+
+Launches the WideKYC SDK.
+
+**Parameters** 
+
+| Parameter name   | Data type   | Description                        |
+| ---------------- |-------------| -----------------------------------|
+| request          | WKYCRequest  |  Specifies the description of the WideKYC SDK to start. For more information see WKYCRequest. |
+| callback         | WKYCCallback |  Called when the SDK transaction ends. For more information see WKYCCallback.                 |
+
+**Returns** 
+
+_N/A_
+
+**Throws**
+
+_N/A_
+
+***
+
