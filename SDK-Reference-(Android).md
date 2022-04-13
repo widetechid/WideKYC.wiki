@@ -17,7 +17,7 @@ The WKYCConstants class is used to provide some constant values, which are used 
 
 | Field name                | Data type   | Description                        |
 | ----------------------- |-----------| ---------------------------------|
-| LOCALE                    | String      |  Standard clientConfig key that is used to represent active language, which is used by the WideKYC SDK. optional parameters of WKYCRequest Class        |
+| LOCALE                    | String      |  Standard clientConfig key that is used to represent active language, which is used by the WideKYC SDK. optional parameters of WKYCRequest Class.        |
 | UI_CONFIG_PATH            | String      |  Standard clientConfig key that is used to represent the UI configuration file path.     |
 | PROCESSED_IMAGE_PATH      | String      |  Standard WKYCResponse key that is used to represent processed image file path.    |
 | LANG_EN                   | String      |  Standard LOCALE key that is used to represent the English language.   |
@@ -37,11 +37,15 @@ The WKYCConstants class is used to provide some constant values, which are used 
 | SL_ID_RECOGNIZE_ADV       | String      |  Standard key that is used to represent ID Recognize Entry service level:`62012`. |
 | SL_ID_VALIDATION_UI       | String      |  Standard key that is used to represent ID Validation UI service level:`62020`. |
 | SL_ID_VALIDATION_API      | String      |  Standard key that is used to represent ID Recognize API service level:`62021`. |
-| ID_NIK                    | String      |  Id Validation non UI.             | 
-| ID_NAME                   | String      |  Id Validation non UI.             |
-| ID_BIRTHDATE              | String      |  Id Validation non UI.             |  
-| ID_BIRTHPLACE             | String      |  Id Validation non UI.             |
-| ID_ADDRESS                | String      |  Id Validation non UI.             |
-| ID_MOTHER_NAME            | String      |  Id Validation non UI.             |
-| ID_IMAGE                  | String      |  Id Validation non UI.             |
-| PASSIVE_LIVENESS_IMAGE    | String      |  Id Validation non UI.             |
+| ID_NIK                    | String      |  Standard key that is used to represent NIK, which is used by the WKYCID.       | 
+| ID_NAME                   | String      |  Standard key that is used to represent Name, which is used by the WKYCID.       | 
+| ID_BIRTHDATE              | String      |  Standard key that is used to represent Birthdate, which is used by the WKYCID.       | 
+| ID_BIRTHPLACE             | String      |  Standard key that is used to represent Birthplace, which is used by the WKYCID.       | 
+| ID_ADDRESS                | String      |  Standard key that is used to represent Address, which is used by the WKYCID.       | 
+| ID_MOTHER_NAME            | String      |  Standard key that is used to represent Mother Name, which is used by the WKYCID.       | 
+| ID_IMAGE                  | String      |  Standard key that is used to represent ID Image, which is used by the WKYCID.       | 
+| PASSIVE_LIVENESS_IMAGE    | String      |  Standard key that is used to represent Selfie Image, which is used by the WKYCID.       | 
+
+
+### Methods
+N/A
