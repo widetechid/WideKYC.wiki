@@ -149,3 +149,25 @@ _N/A_
 
 
 ***
+
+#  WKYCResponse
+`public class WKYCResponse extends Object`
+
+java.lang.Object 
+
+      ↳  com.wide.mobile.widekyc.api.WKYCResponse
+
+The result of the WideKYC SDK. 
+
+##  Fields
+
+| Field name     | Data type   | Description                        |
+| -------------- |-------------| ---------------------------------|
+| status    | String     |  Specifies the result status that is returned by the WideKYC SDK.        |
+| message   | String     |  Specifies the result message that is returned by the WideKYC SDK.       |
+| data      | JSONObject |  Specifies the result data that is returned by the WideKYC SDK.          |
+## Methods
+_N/A_
+
+
+***
