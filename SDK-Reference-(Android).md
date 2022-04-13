@@ -169,5 +169,76 @@ The result of the WideKYC SDK.
 ## Methods
 _N/A_
 
+***
+
+#  WKYCCallback
+`public interface WKYCCallback`
+
+     com.wide.mobile.widekyc.api.WKYCCallback
+
+##  Fields
+_N/A_
+
+## Methods
+### 1. onComplete
+`public abstract void onComplete(WKYCResponse response)` 
+
+This callback method is triggered after the WideKYC process is completed.
+
+**Parameters** 
+
+| Parameter name          | Data type     | Description                        |
+| ----------------------- |---------------| -----------------------------------|
+| response                | WKYCResponse  |  The description of the WideKYC SDK response. For more information see WKYCResponse.      |
+
+
+**Returns** 
+
+_N/A_
+
+**Throws**
+
+_N/A_
+
+### 2. onInterrupted
+`public abstract void onInterrupted(WKYCResponse response)` 
+
+This callback method is triggered when there is an issue with the WideKYC process.
+
+**Parameters** 
+
+| Parameter name          | Data type     | Description                        |
+| ----------------------- |---------------| -----------------------------------|
+| response                | WKYCResponse  |  The description of the WideKYC SDK response. For more information see WKYCResponse.      |
+
+
+**Returns** 
+
+_N/A_
+
+**Throws**
+
+_N/A_
+
+### 3. onCancel
+`public abstract void onCancel(WKYCResponse response)` 
+
+This callback method is triggered when the user clicks Cancel to exit the SDK.
+
+**Parameters** 
+
+| Parameter name          | Data type     | Description                        |
+| ----------------------- |---------------| -----------------------------------|
+| response                | WKYCResponse  |  The description of the WideKYC SDK response. For more information see WKYCResponse.      |
+
+
+**Returns** 
+
+_N/A_
+
+**Throws**
+
+_N/A_
+
 
 ***
