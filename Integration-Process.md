@@ -30,7 +30,7 @@ b. Add the SDK dependency
 
 Add the SDK as a dependency in your module's (application-level) gradle file (usually app/build.gradle).
 
-    implementation ('id.co.widetechnologies.component.mobile:widekyc:1.1.0'){transitive = true}
+    implementation ('id.co.widetechnologies.component.mobile:widekyc:1.1.1'){transitive = true}
 
 ### 2. Get meta information
 
