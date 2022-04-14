@@ -3,6 +3,11 @@ This wiki contains references for the Android SDK
 # Contents
 
 - [WKYCConstants](#WKYCConstants)
+- [WKYC](#WKYC)
+- [WKYCRequest](#WKYCRequest)
+- [WKYCResponse](#WKYCResponse)
+- [WKYCCallback](#WKYCCallback)
+- [WKYCID](#WKYCID)
 
 ***
 
@@ -235,6 +240,64 @@ This callback method is triggered when the user clicks Cancel to exit the SDK.
 **Returns** 
 
 _N/A_
+
+**Throws**
+
+_N/A_
+
+
+***
+
+#  WKYCID
+`public class WKYCID extends Object`
+
+java.lang.Object 
+
+      ↳  com.wide.mobile.widekyc.api.WKYCID
+
+This class provides a container for user ID information used on ID Validation Products.  
+
+##  Fields
+| Fields name            | Data type   | Description                        |
+| ---------------------- |-------------| -----------------------------------|
+| nik                    | String      |  Specifies the NIK (Id Number) of the user ID.       | 
+| name                   | String      |  Specifies the name (Id Number) of the user ID.       | 
+| birthdate              | String      |  Specifies the birthdate (Id Number) of the user ID.       | 
+| birthplace             | String      |  Specifies the birthplace (Id Number) of the user ID.       | 
+| address                | String      |  Specifies the address (Id Number) of the user ID.       | 
+| motherName             | String      |  Specifies the motherName (Id Number) of user ID.       | 
+| faceCaptureImage       | String      |  Specifies the captured photo of the user's face.       | 
+
+## Methods
+### 1. getParams
+`public JSONObject getParams()` 
+
+Generates JSONObject of User ID Field provided.
+
+**Parameters** 
+
+_N/A_
+
+**Returns** 
+
+All User ID Information. Used on the internal ID Validation process.
+
+**Throws**
+
+_N/A_
+
+### 2. getBasicInformation
+`public String getBasicInformation()` 
+
+Generates String information of the basic User ID Field provided.
+
+**Parameters** 
+
+_N/A_
+
+**Returns** 
+
+Basic information of the User ID. Used on the internal ID Validation process.
 
 **Throws**
 
