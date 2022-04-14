@@ -2,7 +2,7 @@ This wiki contains API References of WideKYC SDK
 
 # Contents
 
-- [Service Level](#ServiceLevel)# 
+- [Service Level](#service-level)
 
 
 # Service Level 
