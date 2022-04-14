@@ -1,12 +1,16 @@
 This wiki introduces how to implement the Wide SDK on and client-side mobile.
 
-## Contents
+# Contents
 
 - [SDK requirements](#sdk-requirements)
 - [Android Integration](#android-integration)
 - [IOS Integration](#ios-integration)
 
-## SDK requirements
+
+***
+
+
+# SDK requirements
 The Wide SDK supports both Android and iOS. To integrate the Wide SDK, ensure your mobile device system meets the following requirements:
 
 * Operation system version must be Android 4.3 or later, or iOS 8 or later.
@@ -14,11 +18,11 @@ The Wide SDK supports both Android and iOS. To integrate the Wide SDK, ensure yo
 
 Note: please note x86 architecture is not supported.
 
-## Android Integration
+# Android Integration
 
-### 1. Import the SDK
+## 1. Import the SDK
 
-a. Configure the maven repository 
+**a. Configure the maven repository**
 
 Add the following maven repository configuration to the build.gradle file that is in your project root directory.
 
@@ -26,25 +30,25 @@ Add the following maven repository configuration to the build.gradle file that i
          url 'https://rpt.primecash.co.id/nexus/repository/maven-releases/'
     }
 
-b. Add the SDK dependency 
+**b. Add the SDK dependency**
 
 Add the SDK as a dependency in your module's (application-level) gradle file (usually app/build.gradle).
 
     implementation ('id.co.widetechnologies.component.mobile:widekyc:1.1.1'){transitive = true}
 
-### 2. Get meta information
+## 2. Get meta information
 
 Use the `WKYC` class and its method `getMetaInfo` for transaction later. 
 
     WKYC wkyc = WKYC.getInstance(applicationContext);
     String metaInfo = WKYC.getMetaInfo(applicationContext); 
 
-### 3. Initialize a transaction
+## 3. Initialize a transaction
 Send a request that contains the meta-information to your (merchant) server to initialize a transaction. Then your (merchant) server needs to call the initialize API to obtain the configuration and return it to your (merchant) application.
 
-### 4. Start the transaction flow
+## 4. Start the transaction flow
 
-a. Construct the `WKYCRequest` object with the config that is returned from the merchant server using the GSON library to easily map the result to `WKYCConfig` class
+**a. Construct the `WKYCRequest` object with the config that is returned from the merchant server using the GSON library to easily map the result to `WKYCConfig` class**
 
     InitResponse initResponse = new Gson().fromJson(configurationJson.getString(Constants.CONTENT), InitResponse.class);
     WKYCRequest request = new WKYCRequest();
@@ -53,7 +57,7 @@ a. Construct the `WKYCRequest` object with the config that is returned from the 
     request.clientConfig.put(WKYCConstants.LOCALE, WKYCConstants.LANG_EN);
     return request;
 
-b. Start the transaction flow by calling the start method with the `WKYCRequest` object that is constructed in Step 4(a). You also need to override the callback functions to handle the transaction result. 
+**b. Start the transaction flow by calling the start method with the `WKYCRequest` object that is constructed in Step 4(a). You also need to override the callback functions to handle the transaction result.**
 
     wkyc.start(initResponse, new WideCallback() {
         @Override
@@ -73,7 +77,7 @@ If the end-user has not completed the flow or client or server-side runtime erro
 
 And if the end-user canceled the process using the title back button or native back on their device, the onCancel method is invoked, where related process logic needs to be implemented according to your business requirements.
 
-### 5. Customize UI
+## 5. Customize UI
 
 You can customize some aspects of WideKYC User Interface. We provide `config.json` that you can look up at :
    
@@ -83,7 +87,7 @@ You can change every value defined on `config.json` to suit your application sty
 
     request.clientConfig.put(WKYCConstants.UI_CONFIG_PATH, "config.json");
  
-### 6. (Optional) Handle ProGuard
+## 6. (Optional) Handle ProGuard
 
 If ProGuard is enabled in your android application, to ensure the WideKYC SDK can be invoked by your application successfully, add the following configuration to the project's confusing file：
 
@@ -93,19 +97,19 @@ If ProGuard is enabled in your android application, to ensure the WideKYC SDK ca
        <methods>;
     }
 
-## iOS Integration
+# iOS Integration
 
-### 1. Configure the SDK dependency
+## 1. Configure the SDK dependency
 Extract widekyc.framework zip & Import to your project
 
-a. XCODE Configuration
+**a. XCODE Configuration**
 
 Add widekyc.framework to target app -> general -> Frameworks and Libraries -> add new framework -> choose widekyc.framework in your directory.
 
 ![XCODEConfiguration](https://github.com/widetechid/WideKYC/blob/main/assets/xcodeConfig.png)
 <p align=center>Figure 3. XCODE Configuration</p>
 
-b. Add the SDK dependency 
+**b. Add the SDK dependency**
 
 Create or update your podfile and run pod install
 
@@ -119,7 +123,7 @@ Create or update your podfile and run pod install
     pod 'GoogleMLKit/FaceDetection'
     pod 'KDCircularProgress'
 
-### 2. Get meta information
+## 2. Get meta information
 Use the `WKYC` class and its method `getMetaInfo` to get the meta information about the WideKYC SDK and the user's device. The meta information is used to initialize a transaction later.
 
     import widekyc & SwiftyJSON
@@ -131,19 +135,19 @@ Use the `WKYC` class and its method `getMetaInfo` to get the meta information ab
     let json = JSON(wkyc.getMetaInfo())
     let metaInfo = String(data: try! JSONEncoder().encode(json), encoding: .utf8)
 
-### 3. Initialize a transaction
+## 3. Initialize a transaction
 Send a request that contains the meta-information to your (merchant) server to initialize a transaction. Then your (merchant) server needs to call the initialize API to obtain the configuration and return it to your (merchant) application.
 
-### 4. Start the transaction flow
+## 4. Start the transaction flow
 
-a. Construct the `WKYCRequest` object with the config that is returned from the merchant server and map its result to `WKYCConfig` class
+**a. Construct the `WKYCRequest` object with the config that is returned from the merchant server and map its result to `WKYCConfig` class**
         
     let request = WKYCRequest()
     request.wkycConfig = wkycConfig
     request.clientConfig = [WKYCConstants.LOCALE : "en-US"]
 
 
-b. Start the transaction flow by calling the start method with the `WKYCRequest` object that is constructed in Step 4(a). You also need to override the callback functions to handle the transaction result.
+**b. Start the transaction flow by calling the start method with the `WKYCRequest` object that is constructed in Step 4(a). You also need to override the callback functions to handle the transaction result.**
 
      WKYC.sharedInstance.start(request: request,
           completeCallback: {
