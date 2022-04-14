@@ -1,1 +1,1 @@
-WideKYC • [Home](https://github.com/widetechid/WideKYC) • [Integration Process](https://github.com/widetechid/WideKYC/wiki/Integration-Process) • [Website](https://widetechnologies.co.id)
+WideKYC • [Main](https://github.com/widetechid/WideKYC) • [Website](https://widetechnologies.co.id)
