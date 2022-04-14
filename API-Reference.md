@@ -1,5 +1,12 @@
-## Service Level 
-The following table shows the service level types that are supported by the WideKYC SDK APIs, and the corresponding validation & behaviour that are returned/processed for each service level type.
+This wiki contains API References of WideKYC SDK
+
+# Contents
+
+- [Service Level](#ServiceLevel)# 
+
+
+# Service Level 
+The following table shows the service level types that are supported by the WideKYC SDK APIs and the corresponding validation & behavior that are returned/processed for each service level type.
 
 | Product            | Service Level     | Description                        |
 | :----------------: |:-----------------:| :---------------------------------:|
