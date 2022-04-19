@@ -27,7 +27,7 @@ Note: please note x86 architecture is not supported.
 Add the following maven repository configuration to the build.gradle file that is in your project root directory.
 
     maven {
-         url 'https://rpt.primecash.co.id/nexus/repository/maven-releases/'
+         url 'https://nexus.primecash.co.id/repository/maven-releases/'
     }
 
 **b. Add the SDK dependency**
