@@ -173,4 +173,5 @@ You can customize some aspects of WideKYC User Interface. We provide `config.jso
     
 You can change every value defined on `config.json` to suit your application styles. To Activate the Customized UI you can pass the config file name to `WKYCRequest` client config
 
-    request.clientConfig = "config.json"
+    dictJson[WKYCConstants.UI_CONFIG_PATH] = "config.json"
+    request.clientConfig = dictJson
