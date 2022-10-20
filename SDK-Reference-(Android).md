@@ -139,7 +139,7 @@ java.lang.Object
 
       ↳  com.wide.mobile.widekyc.api.WKYCRequest
 
-This class is an abstract description of an operation to be performed, which can be used with WKYC class to launch the ZOLOZ SDK. 
+This class is an abstract description of an operation to be performed, which can be used with WKYC class to launch the WideKYC SDK. 
 
 ##  Fields
 
