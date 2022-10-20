@@ -13,7 +13,7 @@ This wiki introduces how to implement the Wide SDK on and client-side mobile.
 # SDK requirements
 The Wide SDK supports both Android and iOS. To integrate the Wide SDK, ensure your mobile device system meets the following requirements:
 
-* Operation system version must be Android 5 or later, or iOS 8 or later.
+* Operation system version must be Android 5 or later, or iOS 11 or later.
 * Permissions of network and camera must be granted to the Wide SDK.
 
 # Android Integration
