@@ -13,10 +13,8 @@ This wiki introduces how to implement the Wide SDK on and client-side mobile.
 # SDK requirements
 The Wide SDK supports both Android and iOS. To integrate the Wide SDK, ensure your mobile device system meets the following requirements:
 
-* Operation system version must be Android 4.3 or later, or iOS 8 or later.
+* Operation system version must be Android 5 or later, or iOS 8 or later.
 * Permissions of network and camera must be granted to the Wide SDK.
-
-Note: please note x86 architecture is not supported.
 
 # Android Integration
 
@@ -34,17 +32,17 @@ Add the following maven repository configuration to the build.gradle file that i
 
 Add the SDK as a dependency in your module's (application-level) gradle file (usually app/build.gradle).
 
-    implementation ('id.co.widetechnologies.component.mobile:widekyc:1.1.1'){transitive = true}
+    implementation ('id.co.widetechnologies.component.mobile:widekyc:1.1.2'){transitive = true}
 
 ## 2. Get meta information
 
-Use the `WKYC` class and its method `getMetaInfo` for transaction later. 
+Use the `WKYC` class and its method `getMetaInfo` for transactions later. 
 
     WKYC wkyc = WKYC.getInstance(applicationContext);
     String metaInfo = WKYC.getMetaInfo(applicationContext); 
 
 ## 3. Initialize a transaction
-Send a request that contains the meta-information to your (merchant) server to initialize a transaction. Then your (merchant) server needs to call the initialize API to obtain the configuration and return it to your (merchant) application.
+Send a request that contains product code, service level and the meta-information to your (merchant) server to initialize a transaction. Then your (merchant) server needs to call the initialize API to obtain the configuration and return it to your (merchant) application.
 
 ## 4. Start the transaction flow
 
@@ -55,19 +53,22 @@ Send a request that contains the meta-information to your (merchant) server to i
     request.wkycConfig = new Gson().fromJson(resultJson.getString("content"), WKYCConfig.class);
     request.clientConfig = new HashMap<>();
     request.clientConfig.put(WKYCConstants.LOCALE, WKYCConstants.LANG_EN);
-    return request;
 
 **b. Start the transaction flow by calling the start method with the `WKYCRequest` object that is constructed in Step 4(a). You also need to override the callback functions to handle the transaction result.**
 
-    wkyc.start(initResponse, new WideCallback() {
+    WKYC wkyc = WKYC.getInstance(context);
+    wkyc.start(request, new WideCallback() {
         @Override
         public void onCompleted(WKYCResponse response) {
+           /** handle check result with given transactionId */
         }
         @Override
         public void onInterrupted(WKYCResponse response) {
+           /** handle on process interrupted */
         }
         @Override
         public void onCancel(WKYCResponse response) {
+           /** handle on user cancel the process */
         }
     });
 
