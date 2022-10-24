@@ -31,7 +31,6 @@ The WKYCConstants class is used to provide some constant values, which are used 
 | PASSIVE_LIVENESS          | String      |  Standard key that is used to represent Passive Liveness product type:`00`. |
 | ID_RECOGNIZE              | String      |  Standard key that is used to represent ID Recognize product type:`01`. |
 | ID_VALIDATION             | String      |  Standard key that is used to represent ID Validation product type:`02`. |
-| REAL_ID                   | String      |  Standard key that is used to represent Real ID product type:`03`. |
 | SL_PASSIVE_LIVENESS_MED   | String      |  Standard key that is used to represent Passive Liveness Medium service level:`62000`. |
 | SL_PASSIVE_LIVENESS_ADV   | String      |  Standard key that is used to represent Passive Liveness Advanced service level:`62001`. |
 | SL_ID_RECOGNIZE_ENT       | String      |  Standard key that is used to represent ID Recognize Entry service level:`62010`. |
