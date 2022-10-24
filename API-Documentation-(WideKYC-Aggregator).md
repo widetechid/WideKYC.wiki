@@ -7,9 +7,11 @@ Every merchant must have merchant server that will send data to merchant app and
 ## 1.2. Request Header
 This API does not have request header.
 ## 1.3. Request Body
-| Product Type       | Product Name       | Description                          |
-| :----------------: |:------------------:|:------------------------------------:|
-| 00                 | Liveness Detection |  Liveness Detection of Selfie Photo. |
-| 01                 | Id Recognize       |  OCR of eKTP.                        |
-| 02                 | Id Validation      |  Id Validation by Dukcapil - Population and Civil Registration Agency. |
-| 06                 | RealID             |  _(beta)_ ID Recognize -> Liveness Detection -> ID Validation.         |
+| Parameter       | Data Type       | Required| Description                          |
+| :-------------: |:---------------:|:-------:|:------------------------------------:|
+| product         | Integer         |  Yes    |Product code. Available values:
+                                               00 = Liveness Detection
+                                               01 = ID Recognize
+                                               02 = ID Validation
+| serviceLevel    | String          |  Yes    |
+| metaInfo        | String          |  Yes    |
