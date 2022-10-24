@@ -6,6 +6,7 @@ Every merchant must have merchant server that will send data to merchant app and
 | POST                 | http://34.101.86.149:8081/initMerchant |  
 ## 1.2. Request Header
 This API does not have request header.
+m
 ## 1.3. Request Body
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|:----------------------------------------------------------------:|
