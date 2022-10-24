@@ -1,3 +1,25 @@
+This wiki contains API Documentation for WideKYC Aggregator
+
+# Contents
+
+[1. Initialize to Merchant](#initialize-to-merchant)<br/>
+&nbsp;&nbsp;&nbsp;[1.1. URL](#initialize-to-merchant-URL)<br/>
+&nbsp;&nbsp;&nbsp;[1.2. Request Header](#initialize-to-merchant-request-header)<br/>
+&nbsp;&nbsp;&nbsp;[1.3. Request Body](#initialize-to-merchant-request-body)<br/>
+&nbsp;&nbsp;&nbsp;[1.4. Sample Data](#initialize-to-merchant-sample-data)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.1. Successful](#initialize-to-merchant-successful)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.2. Service is Not Activated](#initialize-to-merchant-service-is-not-activated)<br/>
+[2. Initialize to PrismaGateway](#initialize-to-prismagateway)<br/>
+&nbsp;&nbsp;&nbsp;[2.1. URL](#initialize-to-prismagateway-URL)<br/>
+&nbsp;&nbsp;&nbsp;[2.2. Request Header](#initialize-to-prismagateway-request-header)<br/>
+&nbsp;&nbsp;&nbsp;[2.3. Request Body](#initialize-to-prismagateway-request-body)<br/>
+&nbsp;&nbsp;&nbsp;[2.4. Sample Data](#initialize-to-prismagateway-sample-data)<br/>
+[3. Check Result](#check-result)<br/>
+&nbsp;&nbsp;&nbsp;[3.1. URL](#check-result-URL)<br/>
+&nbsp;&nbsp;&nbsp;[3.2. Request Header](#check-result-request-header)<br/>
+&nbsp;&nbsp;&nbsp;[3.3. Request Body](#check-result-request-body)<br/>
+&nbsp;&nbsp;&nbsp;[3.4. Sample Data](#check-result-sample-data)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.1. Service is Expired](#check-result-service-is-expired)<br/>
 # 1. Initialize to Merchant
 Every merchant must have merchant server that will send data to merchant app and PrismaGateway. Merchant server must have an API that will be used by merchant app to initialize request. The URL of the API is defined by merchant. In this document, the example of the URL is 
 http://34.101.86.149:8081/initMerchant
@@ -10,9 +32,9 @@ This API does not have request header.
 ## 1.3. Request Body
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
-| product         | Integer         |  Yes    |Product code. Available values:<br/>00 = Liveness Detection<br/>01 = ID Recognize<br/>02 = ID Validation
-| serviceLevel    | String          |  Yes    |Service level type based on the chosen product. Available values: |
-| metaInfo        | String          |  Yes    |Service level type based on the chosen product. Available values: |
+| product         | Integer         |  Yes    |Product code. Available values:<br/>00 = Liveness Detection<br/>01 = ID Recognize<br/>02 = ID Validation |
+| serviceLevel    | String          |  Yes    |Service level type based on the chosen product. Available values: <br/>-For Liveness Detection:<br/>62000 = Medium liveness validation<br/>62001 = Advanced liveness validation<br/>-For ID Recognize:<br/>62010 = No SDK Validation<br/>62011 = Medium ID Recognize validation<br/>62012 = Advanced ID Recognize validation<br/>-For ID Validation:<br/>62020 = ID Validation with UI<br/>62021 = Id Validation Non UI |
+| metaInfo        | String          |  Yes    |Device meta info |
 ## 1.4. Sample Data
 ### 1.4.1. Successful
 Request:<br/>
@@ -24,3 +46,111 @@ Request:<br/>
 }
 
 ```
+Response:<br/>
+```json
+{
+    "statusCode": "SUCCESSFUL",
+    "content": {
+        "trxId": "OWI0OWI4ZGEtODgxOC00MTE2LWJjMGQtYTk1YTc3MzllMDkyLjIwMjIxMDI0MTI0OTAxNDUxNg==",
+        "product": "00",
+        "gatewayUrl": "http://34.101.86.149:9090/api/start",
+        "serviceLevel": "62000"
+    }
+}
+
+```
+Status Code:<br/>
+```json
+200
+```
+### 1.4.2. Service is Not Activated
+Request:<br/>
+```json
+{
+   "product":"01",
+   "serviceLevel":"62010",
+   "metaInfo":"{\"deviceId\":\"eb2a3288-961b-4118-a394-c1bb97ca4973\",\"getDeviceType\":\"android\",\"getDeviceModel\":\"sdk_gphone_x86\",\"getAppName\":\"com.wide.mobile.kyc\",\"getAppVersion\":\"1.0\",\"getOsVersion\":\"11\"}"
+}
+
+
+```
+Response:<br/>
+```json
+{
+    "statusCode": "ERROR",
+    "responseStatusDetails": [
+        {
+            "description": "Service is not activated. Please Check Available Service in Manage Service Menu",
+            "type": "Exception"
+        }
+    ]
+}
+
+
+```
+Status Code:<br/>
+```json
+200
+```
+# 2. Initialize to PrismaGateway
+After merchant app has initialized request to merchant server then merchant server will process the request to PrismaGateway.
+## 2.1. URL
+| Method       | URL       | 
+| :----------------: |:------------------:|
+| POST                 | http://34.101.86.149:9090/api/initialize |  
+## 2.2. Request Header
+| Parameter       | Data Type       | Required| Description                                                      |
+| :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
+| token           | String          |  Yes    |Access token of each merchant. Access token can be obtained from portal after merchant has registered to portal and approved by finance |
+| Content-Type    | String          |  Yes    |Content type of the request. Fill the value with “application/json” |
+## 2.3. Request Body
+| Parameter       | Data Type       | Required| Description                                                      |
+| :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
+| product         | Integer         |  Yes    |Product code. Available values:<br/>00 = Liveness Detection<br/>01 = ID Recognize<br/>02 = ID Validation |
+| serviceLevel    | String          |  Yes    |Service level type based on the chosen product. Available values: <br/>-For Liveness Detection:<br/>62000 = Medium liveness validation<br/>62001 = Advanced liveness validation<br/>-For ID Recognize:<br/>62010 = No SDK Validation<br/>62011 = Medium ID Recognize validation<br/>62012 = Advanced ID Recognize validation<br/>-For ID Validation:<br/>62020 = ID Validation with UI<br/>62021 = Id Validation Non UI |
+| metaInfo        | String          |  Yes    |Device meta info |
+| channel        | String          |  Yes    |Channel where the request is coming from |
+| transactionRefNo        | String          |  Yes    | |
+## 2.4. Sample Data
+# 3. Check Result
+After product has finished to be used, the result will be checked. Merchant server will send the request to PrismaGateway.
+## 3.1. URL
+| Method       | URL       | 
+| :----------------: |:------------------:|
+| POST                 | http://34.101.86.149:9090/api/checkResult |  
+## 3.2. Request Header
+| Parameter       | Data Type       | Required| Description                                                      |
+| :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
+| token           | String          |  Yes    |Access token of each merchant. Access token can be obtained from portal after merchant has registered to portal and approved by finance |
+| Content-Type    | String          |  Yes    |Content type of the request. Fill the value with “application/json” |
+## 3.3. Request Body
+| Parameter       | Data Type       | Required| Description                                                      |
+| :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
+| trxId           | String          |  Yes    |Transaction ID to process the product that is generated by PrismaGateway |
+## 3.4. Sample Data
+### 3.4.1. Service is Expired
+Request:<br/>
+```json
+{  "trxId":"ZDNjZDIyMWEtYWVhMy00YjA3LThlOWQtZjI0ZTZhMWMzYWI1LjIwMjIwNzA3MTMxNjAwOTg5Mw=="
+}
+
+```
+Response:<br/>
+```json
+{
+    "statusCode": "ERROR",
+    "responseStatusDetails": [
+        {
+            "description": "error service already expired ",
+            "type": "Exception"
+        }
+    ]
+}
+
+```
+Status Code:<br/>
+```json
+200
+```
+
+
