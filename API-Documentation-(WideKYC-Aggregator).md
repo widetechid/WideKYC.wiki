@@ -7,11 +7,11 @@ Every merchant must have merchant server that will send data to merchant app and
 ## 1.2. Request Header
 This API does not have request header.
 ## 1.3. Request Body
-| Parameter       | Data Type       | Required| Description                          |
-| :-------------: |:---------------:|:-------:|:------------------------------------:|
+| Parameter       | Data Type       | Required| Description                                                      |
+| :-------------: |:---------------:|:-------:|:----------------------------------------------------------------:|
 | product         | Integer         |  Yes    |Product code. Available values:
                                                00 = Liveness Detection
                                                01 = ID Recognize
                                                02 = ID Validation
-| serviceLevel    | String          |  Yes    |
-| metaInfo        | String          |  Yes    |
+| serviceLevel    | String          |  Yes    |Service level type based on the chosen product. Available values: |
+| metaInfo        | String          |  Yes    |Service level type based on the chosen product. Available values: |
