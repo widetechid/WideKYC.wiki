@@ -2,19 +2,19 @@ This wiki contains API Documentation for WideKYC Aggregator
 
 # Contents
 
-[1. Initialize to Merchant](#initialize-to-merchant)<br/>
-&nbsp;&nbsp;&nbsp;[1.1. URL](#initialize-to-merchant-URL)<br/>
+[1. Initialize to Merchant](#1-initialize-to-merchant)<br/>
+&nbsp;&nbsp;&nbsp;[1.1. URL](#initialize-to-merchant-url)<br/>
 &nbsp;&nbsp;&nbsp;[1.2. Request Header](#initialize-to-merchant-request-header)<br/>
 &nbsp;&nbsp;&nbsp;[1.3. Request Body](#initialize-to-merchant-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[1.4. Sample Data](#initialize-to-merchant-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.1. Successful](#initialize-to-merchant-successful)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.2. Service is Not Activated](#initialize-to-merchant-service-is-not-activated)<br/>
-[2. Initialize to PrismaGateway](#initialize-to-prismagateway)<br/>
+[2. Initialize to PrismaGateway](#2-initialize-to-prismagateway)<br/>
 &nbsp;&nbsp;&nbsp;[2.1. URL](#initialize-to-prismagateway-URL)<br/>
 &nbsp;&nbsp;&nbsp;[2.2. Request Header](#initialize-to-prismagateway-request-header)<br/>
 &nbsp;&nbsp;&nbsp;[2.3. Request Body](#initialize-to-prismagateway-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[2.4. Sample Data](#initialize-to-prismagateway-sample-data)<br/>
-[3. Check Result](#check-result)<br/>
+[3. Check Result](#3-check-result)<br/>
 &nbsp;&nbsp;&nbsp;[3.1. URL](#check-result-URL)<br/>
 &nbsp;&nbsp;&nbsp;[3.2. Request Header](#check-result-request-header)<br/>
 &nbsp;&nbsp;&nbsp;[3.3. Request Body](#check-result-request-body)<br/>
@@ -23,20 +23,20 @@ This wiki contains API Documentation for WideKYC Aggregator
 # 1. Initialize to Merchant
 Every merchant must have merchant server that will send data to merchant app and PrismaGateway. Merchant server must have an API that will be used by merchant app to initialize request. The URL of the API is defined by merchant. In this document, the example of the URL is 
 http://34.101.86.149:8081/initMerchant
-## 1.1. URL
+## 1.1. URL <a name="initialize-to-merchant-url"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
 | POST                 | http://34.101.86.149:8081/initMerchant |  
-## 1.2. Request Header
+## 1.2. Request Header <a name="initialize-to-merchant-request-header"></a>
 This API does not have request header.
-## 1.3. Request Body
+## 1.3. Request Body <a name="initialize-to-merchant-request-body"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | product         | Integer         |  Yes    |Product code. Available values:<br/>00 = Liveness Detection<br/>01 = ID Recognize<br/>02 = ID Validation |
 | serviceLevel    | String          |  Yes    |Service level type based on the chosen product. Available values: <br/>-For Liveness Detection:<br/>62000 = Medium liveness validation<br/>62001 = Advanced liveness validation<br/>-For ID Recognize:<br/>62010 = No SDK Validation<br/>62011 = Medium ID Recognize validation<br/>62012 = Advanced ID Recognize validation<br/>-For ID Validation:<br/>62020 = ID Validation with UI<br/>62021 = Id Validation Non UI |
 | metaInfo        | String          |  Yes    |Device meta info |
-## 1.4. Sample Data
-### 1.4.1. Successful
+## 1.4. Sample Data <a name="initialize-to-merchant-sample-data"></a>
+### 1.4.1. Successful <a name="initialize-to-merchant-successful"></a>
 Request:<br/>
 ```json
 {
@@ -63,7 +63,7 @@ Status Code:<br/>
 ```json
 200
 ```
-### 1.4.2. Service is Not Activated
+### 1.4.2. Service is Not Activated <a name="initialize-to-merchant-service-is-not-activated"></a>
 Request:<br/>
 ```json
 {
@@ -94,16 +94,16 @@ Status Code:<br/>
 ```
 # 2. Initialize to PrismaGateway
 After merchant app has initialized request to merchant server then merchant server will process the request to PrismaGateway.
-## 2.1. URL
+## 2.1. URL <a name="initialize-to-prismagateway-URL"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
 | POST                 | http://34.101.86.149:9090/api/initialize |  
-## 2.2. Request Header
+## 2.2. Request Header <a name="initialize-to-prismagateway-request-header"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | token           | String          |  Yes    |Access token of each merchant. Access token can be obtained from portal after merchant has registered to portal and approved by finance |
 | Content-Type    | String          |  Yes    |Content type of the request. Fill the value with “application/json” |
-## 2.3. Request Body
+## 2.3. Request Body <a name="initialize-to-prismagateway-request-body"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | product         | Integer         |  Yes    |Product code. Available values:<br/>00 = Liveness Detection<br/>01 = ID Recognize<br/>02 = ID Validation |
@@ -111,24 +111,24 @@ After merchant app has initialized request to merchant server then merchant serv
 | metaInfo        | String          |  Yes    |Device meta info |
 | channel        | String          |  Yes    |Channel where the request is coming from |
 | transactionRefNo        | String          |  Yes    | |
-## 2.4. Sample Data
+## 2.4. Sample Data <a name="initialize-to-prismagateway-sample-data"></a>
 # 3. Check Result
 After product has finished to be used, the result will be checked. Merchant server will send the request to PrismaGateway.
-## 3.1. URL
+## 3.1. URL <a name="check-result-URL"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
 | POST                 | http://34.101.86.149:9090/api/checkResult |  
-## 3.2. Request Header
+## 3.2. Request Header <a name="check-result-request-header"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | token           | String          |  Yes    |Access token of each merchant. Access token can be obtained from portal after merchant has registered to portal and approved by finance |
 | Content-Type    | String          |  Yes    |Content type of the request. Fill the value with “application/json” |
-## 3.3. Request Body
+## 3.3. Request Body <a name="check-result-request-body"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | trxId           | String          |  Yes    |Transaction ID to process the product that is generated by PrismaGateway |
-## 3.4. Sample Data
-### 3.4.1. Service is Expired
+## 3.4. Sample Data <a name="check-result-sample-data"></a>
+### 3.4.1. Service is Expired <a name="check-result-service-is-expired"></a>
 Request:<br/>
 ```json
 {  "trxId":"ZDNjZDIyMWEtYWVhMy00YjA3LThlOWQtZjI0ZTZhMWMzYWI1LjIwMjIwNzA3MTMxNjAwOTg5Mw=="
