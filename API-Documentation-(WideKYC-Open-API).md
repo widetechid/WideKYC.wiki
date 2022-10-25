@@ -13,6 +13,12 @@ This wiki contains API Documentation for WideKYC Open API
 &nbsp;&nbsp;&nbsp;[2.3. Request Body](#id-recognize-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[2.4. Sample Data](#id-recognize-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.1. Quota Exceeded](#id-recognize-quota-exceeded)<br/>
+[3. ID Validation](#3-id-validation)<br/>
+&nbsp;&nbsp;&nbsp;[3.1. URL](#id-validation-URL)<br/>
+&nbsp;&nbsp;&nbsp;[3.2. Request Header](#id-validation-request-header)<br/>
+&nbsp;&nbsp;&nbsp;[3.3. Request Body](#id-validation-request-body)<br/>
+&nbsp;&nbsp;&nbsp;[3.4. Sample Data](#id-validation-sample-data)<br/>
+
 
 # 1. Liveness Detection
 By using this open API, merchant server will send the request regarding liveness detection of selfie photo to PrismaGateway.
@@ -103,3 +109,20 @@ Status Code:<br/>
 ```json
 200
 ```
+# 3. ID Validation
+By using this open API, merchant server will send the request regarding ID validation by Dukcapil (Population and Civil Registration Agency) to PrismaGateway.
+## 3.1. URL <a name="id-validation-url"></a>
+| Method       | URL       | 
+| :----------------: |:------------------:|
+| POST                 |  |  
+## 1.2. Request Header <a name="id-validation-request-header"></a>
+| Parameter       | Data Type       | Required| Description                                                      |
+| :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
+| token           | String          |  Yes    |Access token of each merchant. Access token can be obtained from portal after merchant has registered to portal and approved by finance |
+| Content-Type    | String          |  Yes    |Content type of the request. Fill the value with “application/json” |
+## 1.3. Request Body <a name="id-validation-request-body"></a>
+| Parameter       | Data Type       | Required| Description                                                      |
+| :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
+| transactionRefNo         | Integer         |  Yes    | |
+| selfie_image    |           |  Yes    | |
+## 1.4. Sample Data <a name="id-validation-sample-data"></a>
