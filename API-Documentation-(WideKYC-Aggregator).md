@@ -33,7 +33,7 @@ This API does not have request header.
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | product         | Integer         |  Yes    |Product code. Available values:<br/>00 = Liveness Detection<br/>01 = ID Recognize<br/>02 = ID Validation |
-| serviceLevel    | String          |  Yes    |Service level type based on the chosen product. Available values: <br/>-For Liveness Detection:<br/>62000 = Medium liveness validation<br/>62001 = Advanced liveness validation<br/>-For ID Recognize:<br/>62010 = No SDK Validation<br/>62011 = Medium ID Recognize validation<br/>62012 = Advanced ID Recognize validation<br/>-For ID Validation:<br/>62020 = ID Validation with UI<br/>62021 = Id Validation Non UI |
+| serviceLevel    | Integer          |  Yes    |Service level type based on the chosen product. Available values: <br/>-For Liveness Detection:<br/>62000 = Medium liveness validation<br/>62001 = Advanced liveness validation<br/>-For ID Recognize:<br/>62010 = No SDK Validation<br/>62011 = Medium ID Recognize validation<br/>62012 = Advanced ID Recognize validation<br/>-For ID Validation:<br/>62020 = ID Validation with UI<br/>62021 = Id Validation Non UI |
 | metaInfo        | String          |  Yes    |Device meta info |
 ## 1.4. Sample Data <a name="initialize-to-merchant-sample-data"></a>
 ### 1.4.1. Successful <a name="initialize-to-merchant-successful"></a>
@@ -107,7 +107,7 @@ After merchant app has initialized request to merchant server then merchant serv
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | product         | Integer         |  Yes    |Product code. Available values:<br/>00 = Liveness Detection<br/>01 = ID Recognize<br/>02 = ID Validation |
-| serviceLevel    | String          |  Yes    |Service level type based on the chosen product. Available values: <br/>-For Liveness Detection:<br/>62000 = Medium liveness validation<br/>62001 = Advanced liveness validation<br/>-For ID Recognize:<br/>62010 = No SDK Validation<br/>62011 = Medium ID Recognize validation<br/>62012 = Advanced ID Recognize validation<br/>-For ID Validation:<br/>62020 = ID Validation with UI<br/>62021 = Id Validation Non UI |
+| serviceLevel    | Integer         |  Yes    |Service level type based on the chosen product. Available values: <br/>-For Liveness Detection:<br/>62000 = Medium liveness validation<br/>62001 = Advanced liveness validation<br/>-For ID Recognize:<br/>62010 = No SDK Validation<br/>62011 = Medium ID Recognize validation<br/>62012 = Advanced ID Recognize validation<br/>-For ID Validation:<br/>62020 = ID Validation with UI<br/>62021 = Id Validation Non UI |
 | metaInfo        | String          |  Yes    |Device meta info |
 | channel        | String          |  Yes    |Channel where the request is coming from |
 | transactionRefNo        | String          |  Yes    | |
