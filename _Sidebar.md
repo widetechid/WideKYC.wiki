@@ -2,6 +2,7 @@
 
 **Integration**
 - [SDK Integration Process](SDK-Integration-Process)
+- [Merchant Server Integration Process](Merchant-Server-Integration-Process)
 
 **References**
 - [SDK API Reference](SDK-API-Reference)
