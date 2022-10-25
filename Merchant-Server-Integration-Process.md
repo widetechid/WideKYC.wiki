@@ -1,4 +1,3 @@
-# Merchant Server Integration Process
 This wiki introduces how to set up a simple merchant server for WideKYC SDK.
 
 ## Contents
