@@ -235,8 +235,7 @@ Status Code:<br/>
 
 
 
-### 3.4.2. Service is Expired <a name="check-result-service-is-expired"></a>
-Trx ID has exceeded expiration time<br/><br/>
+### 3.4.2. Trx ID has exceeded expiration time <a name="check-result-service-is-expired"></a>
 Request:<br/>
 ```json
 {  "trxId":"ZDNjZDIyMWEtYWVhMy00YjA3LThlOWQtZjI0ZTZhMWMzYWI1LjIwMjIwNzA3MTMxNjAwOTg5Mw=="
