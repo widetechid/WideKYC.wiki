@@ -20,7 +20,8 @@ This wiki contains API Documentation for WideKYC Aggregator
 &nbsp;&nbsp;&nbsp;[3.2. Request Header](#check-result-request-header)<br/>
 &nbsp;&nbsp;&nbsp;[3.3. Request Body](#check-result-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[3.4. Sample Data](#check-result-sample-data)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.1. Service is Expired](#check-result-service-is-expired)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.1. Successful](#check-result-successful)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.2. Service is Expired](#check-result-service-is-expired)<br/>
 # 1. Initialize to Merchant
 Every merchant must have merchant server that will send data to merchant app and PrismaGateway. Merchant server must have an API that will be used by merchant app to initialize request. The URL of the API is defined by merchant. In this document, the example of the URL is 
 http://34.101.86.149:8081/initMerchant
