@@ -23,7 +23,7 @@ This wiki contains API Documentation for WideKYC Aggregator
 &nbsp;&nbsp;&nbsp;[3.3. Request Body](#check-result-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[3.4. Sample Data](#check-result-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.1. Successful](#check-result-successful)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.2. Service is Expired](#check-result-service-is-expired)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.2. Trx ID Has Exceeded Expiration Time](#check-result-service-is-expired)<br/>
 # 1. Initialize to Merchant (Customized by Merchant)
 Every merchant must have merchant server that will send data to merchant app and PrismaGateway. Merchant server must have an API that will be used by merchant app to initialize request. The URL, request, and response are defined by merchant. Below is the provided example that later can be customized by merchant based on their requirements.
 ## 1.1. URL <a name="initialize-to-merchant-url"></a>
@@ -235,7 +235,7 @@ Status Code:<br/>
 
 
 
-### 3.4.2. Trx ID has exceeded expiration time <a name="check-result-service-is-expired"></a>
+### 3.4.2. Trx ID Has Exceeded Expiration Time <a name="check-result-service-is-expired"></a>
 Request:<br/>
 ```json
 {  "trxId":"ZDNjZDIyMWEtYWVhMy00YjA3LThlOWQtZjI0ZTZhMWMzYWI1LjIwMjIwNzA3MTMxNjAwOTg5Mw=="
