@@ -1,7 +1,7 @@
 - [Website](https://widetechnologies.co.id) ↗
 
 **Integration**
-- [Integration Process](Integration-Process)
+- [SDK Integration Process](SDK-Integration-Process)
 
 **References**
 - [SDK API Reference](SDK-API-Reference)
