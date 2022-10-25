@@ -1,3 +1,4 @@
+- [Home](https://github.com/widetechid/WideKYC/wiki)
 - [Website](https://widetechnologies.co.id) ↗
 
 **Integration**
