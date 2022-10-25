@@ -2,19 +2,21 @@ This wiki contains API Documentation for WideKYC Aggregator
 
 # Contents
 
-[1. Initialize to Merchant](#1-initialize-to-merchant)<br/>
+[1. Initialize to Merchant (Customized by Merchant)](#1-initialize-to-merchant)<br/>
 &nbsp;&nbsp;&nbsp;[1.1. URL](#initialize-to-merchant-url)<br/>
 &nbsp;&nbsp;&nbsp;[1.2. Request Header](#initialize-to-merchant-request-header)<br/>
 &nbsp;&nbsp;&nbsp;[1.3. Request Body](#initialize-to-merchant-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[1.4. Sample Data](#initialize-to-merchant-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.1. Successful](#initialize-to-merchant-successful)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.2. Service is Not Activated](#initialize-to-merchant-service-is-not-activated)<br/>
 [2. Initialize to PrismaGateway](#2-initialize-to-prismagateway)<br/>
 &nbsp;&nbsp;&nbsp;[2.1. URL](#initialize-to-prismagateway-URL)<br/>
 &nbsp;&nbsp;&nbsp;[2.2. Request Header](#initialize-to-prismagateway-request-header)<br/>
 &nbsp;&nbsp;&nbsp;[2.3. Request Body](#initialize-to-prismagateway-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[2.4. Sample Data](#initialize-to-prismagateway-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.1. Successful](#initialize-to-prismagateway-successful)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2. Service is Not Activated](#initialize-to-prismagateway-service-is-not-activated)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.3. Has Exceeded Subscription Quota](#initialize-to-prismagateway-has-exceeded-subscription-quota)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.4. Finance Administrator Has Not Approved the Service Request](#initialize-to-prismagateway-finance-administrator-has-not-approved-the-service-request)<br/>
 [3. Check Result](#3-check-result)<br/>
 &nbsp;&nbsp;&nbsp;[3.1. URL](#check-result-URL)<br/>
 &nbsp;&nbsp;&nbsp;[3.2. Request Header](#check-result-request-header)<br/>
@@ -22,21 +24,20 @@ This wiki contains API Documentation for WideKYC Aggregator
 &nbsp;&nbsp;&nbsp;[3.4. Sample Data](#check-result-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.1. Successful](#check-result-successful)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.2. Service is Expired](#check-result-service-is-expired)<br/>
-# 1. Initialize to Merchant
-Every merchant must have merchant server that will send data to merchant app and PrismaGateway. Merchant server must have an API that will be used by merchant app to initialize request. The URL of the API is defined by merchant. In this document, the example of the URL is 
-http://34.101.86.149:8081/initMerchant
+# 1. Initialize to Merchant (Customized by Merchant)
+Every merchant must have merchant server that will send data to merchant app and PrismaGateway. Merchant server must have an API that will be used by merchant app to initialize request. The URL, request, and response are defined by merchant. Below is the provided example that later can be customized by merchant based on their requirements.
 ## 1.1. URL <a name="initialize-to-merchant-url"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
 | POST                 | http://34.101.86.149:8081/initMerchant |  
 ## 1.2. Request Header <a name="initialize-to-merchant-request-header"></a>
-This API does not have request header.
+N/A
 ## 1.3. Request Body <a name="initialize-to-merchant-request-body"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | product         | Integer         |  Yes    |Product code. Available values:<br/>00 = Liveness Detection<br/>01 = ID Recognize<br/>02 = ID Validation |
 | serviceLevel    | Integer          |  Yes    |Service level type based on the chosen product. Available values: <br/>-For Liveness Detection:<br/>62000 = Medium liveness validation<br/>62001 = Advanced liveness validation<br/>-For ID Recognize:<br/>62010 = No SDK Validation<br/>62011 = Medium ID Recognize validation<br/>62012 = Advanced ID Recognize validation<br/>-For ID Validation:<br/>62020 = ID Validation with UI<br/>62021 = Id Validation Non UI |
-| metaInfo        | String          |  Yes    |Device meta info |
+| metaInfo        | String          |  No    |Device meta info |
 ## 1.4. Sample Data <a name="initialize-to-merchant-sample-data"></a>
 ### 1.4.1. Successful <a name="initialize-to-merchant-successful"></a>
 Request:<br/>
@@ -65,35 +66,6 @@ Status Code:<br/>
 ```json
 200
 ```
-### 1.4.2. Service is Not Activated <a name="initialize-to-merchant-service-is-not-activated"></a>
-Request:<br/>
-```json
-{
-   "product":"01",
-   "serviceLevel":"62010",
-   "metaInfo":"{\"deviceId\":\"eb2a3288-961b-4118-a394-c1bb97ca4973\",\"getDeviceType\":\"android\",\"getDeviceModel\":\"sdk_gphone_x86\",\"getAppName\":\"com.wide.mobile.kyc\",\"getAppVersion\":\"1.0\",\"getOsVersion\":\"11\"}"
-}
-
-
-```
-Response:<br/>
-```json
-{
-    "statusCode": "ERROR",
-    "responseStatusDetails": [
-        {
-            "description": "Service is not activated. Please Check Available Service in Manage Service Menu",
-            "type": "Exception"
-        }
-    ]
-}
-
-
-```
-Status Code:<br/>
-```json
-200
-```
 # 2. Initialize to PrismaGateway
 After merchant app has initialized request to merchant server then merchant server will process the request to PrismaGateway.
 ## 2.1. URL <a name="initialize-to-prismagateway-URL"></a>
@@ -110,9 +82,9 @@ After merchant app has initialized request to merchant server then merchant serv
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | product         | Integer         |  Yes    |Product code. Available values:<br/>00 = Liveness Detection<br/>01 = ID Recognize<br/>02 = ID Validation |
 | serviceLevel    | Integer         |  Yes    |Service level type based on the chosen product. Available values: <br/>-For Liveness Detection:<br/>62000 = Medium liveness validation<br/>62001 = Advanced liveness validation<br/>-For ID Recognize:<br/>62010 = No SDK Validation<br/>62011 = Medium ID Recognize validation<br/>62012 = Advanced ID Recognize validation<br/>-For ID Validation:<br/>62020 = ID Validation with UI<br/>62021 = Id Validation Non UI |
-| metaInfo        | String          |  Yes    |Device meta info |
-| channel        | String          |  Yes    |Channel where the request is coming from |
-| transactionRefNo        | String          |  Yes    | |
+| metaInfo        | String          |  No    |Device meta info |
+| channel        | String          |  No    |Channel where the request is coming from |
+| transactionRefNo        | String          |  No    | Transaction reference number that is generated by merchant |
 ## 2.4. Sample Data <a name="initialize-to-prismagateway-sample-data"></a>
 ### 2.4.1. Successful <a name="initialize-to-prismagateway-successful"></a>
 Request:<br/>
@@ -142,6 +114,89 @@ Status Code:<br/>
 ```json
 200
 ```
+
+### 2.4.2. Service is Not Activated <a name="initialize-to-prismagateway-service-is-not-activated"></a>
+Request:<br/>
+```json
+{
+   "product":"00",
+   "serviceLevel":"62000",
+   "metaInfo":"{\"deviceId\":\"eb2a3288-961b-4118-a394-c1bb97ca4973\",\"getDeviceType\":\"android\",\"getDeviceModel\":\"sdk_gphone_x86\",\"getAppName\":\"com.wide.mobile.kyc\",\"getAppVersion\":\"1.0\",\"getOsVersion\":\"11\"}",
+   "channel" : "SDK",
+   "transactionRefNo" : "444"
+}
+```
+Response:<br/>
+```json
+{
+    "statusCode": "ERROR",
+    "responseStatusDetails": [
+        {
+            "description": "Service is not activated. Please Check Available Service in Manage Service Menu",
+            "type": "Exception"
+        }
+    ]
+}
+```
+Status Code:<br/>
+```json
+200
+```
+### 2.4.3. Has Exceeded Subscription Quota <a name="initialize-to-prismagateway-has-exceeded-subscription-quota"></a>
+Request:<br/>
+```json
+{
+   "product":"02",
+   "serviceLevel":"62020",
+   "metaInfo":"{\"deviceId\":\"eb2a3288-961b-4118-a394-c1bb97ca4973\",\"getDeviceType\":\"android\",\"getDeviceModel\":\"sdk_gphone_x86\",\"getAppName\":\"com.wide.mobile.kyc\",\"getAppVersion\":\"1.0\",\"getOsVersion\":\"11\"}",
+   "channel" : "SDK",
+   "transactionRefNo" : "1122"
+}
+```
+Response:<br/>
+```json
+{
+    "statusCode": "ERROR",
+    "responseStatusDetails": [
+        {
+            "description": "Quota Exceeded",
+            "type": "Exception"
+        }
+    ]
+}
+```
+Status Code:<br/>
+```json
+200
+```
+### 2.4.4. Finance Administrator Has Not Approved the Service Request <a name="initialize-to-prismagateway-finance-administrator-has-not-approved-the-service-request"></a>
+Request:<br/>
+```json
+{
+   "product":"02",
+   "serviceLevel":"62020",
+   "metaInfo":"{\"deviceId\":\"eb2a3288-961b-4118-a394-c1bb97ca4973\",\"getDeviceType\":\"android\",\"getDeviceModel\":\"sdk_gphone_x86\",\"getAppName\":\"com.wide.mobile.kyc\",\"getAppVersion\":\"1.0\",\"getOsVersion\":\"11\"}",
+   "channel" : "SDK",
+   "transactionRefNo" : "555"
+}
+```
+Response:<br/>
+```json
+{
+    "statusCode": "ERROR",
+    "responseStatusDetails": [
+        {
+            "description": "Service is not activated yet by Admin",
+            "type": "Exception"
+        }
+    ]
+}
+```
+Status Code:<br/>
+```json
+200
+```
+
 # 3. Check Result
 After product has finished to be used, the result will be checked. Merchant server will send the request to PrismaGateway.
 ## 3.1. URL <a name="check-result-URL"></a>
