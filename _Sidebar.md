@@ -1,5 +1,4 @@
-- [Home](https://github.com/widetechid/WideKYC/wiki)
-- [Website](https://widetechnologies.co.id) ↗
+[**Home**](https://github.com/widetechid/WideKYC/wiki)
 
 **Integration**
 - [SDK Integration Process](SDK-Integration-Process)
@@ -9,3 +8,5 @@
 - [SDK API Reference](SDK-API-Reference)
 - [SDK Reference (Android)](SDK-Reference-(Android))
 - [SDK Reference (iOS)](SDK-Reference-(iOS))
+
+[Website](https://widetechnologies.co.id) ↗
