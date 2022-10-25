@@ -1,4 +1,4 @@
-This wiki introduces how to implement the Wide SDK on and client-side mobile.
+This wiki introduces how to implement the WideKYC SDK on and client-side mobile.
 
 # Contents
 
@@ -11,10 +11,10 @@ This wiki introduces how to implement the Wide SDK on and client-side mobile.
 
 
 # SDK requirements
-The Wide SDK supports both Android and iOS. To integrate the Wide SDK, ensure your mobile device system meets the following requirements:
+The WideKYC SDK supports both Android and iOS. To integrate the WideKYC SDK, ensure your mobile device system meets the following requirements:
 
 * Operation system version must be Android 5 or later, or iOS 11 or later.
-* Permissions of network and camera must be granted to the Wide SDK.
+* Permissions of network and camera must be granted to the WideKYC SDK.
 
 # Android Integration
 
