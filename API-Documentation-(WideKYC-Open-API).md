@@ -28,7 +28,7 @@ This wiki contains API Documentation for WideKYC Open API
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.2. Service is Not Activated](#id-validation-service-is-not-activated)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.3. Has Exceeded Subscription Quota](#id-validation-has-exceeded-subscription-quota)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.4. Finance Administrator Has Not Approved the Service Request](#id-validation-finance-administrator-has-not-approved-the-service-request)<br/>
-
+[General Error Response](#general-error-response)<br/>
 
 # 1. Liveness Detection
 By using this open API, merchant server will send the request regarding liveness detection of selfie photo to WideKYC Gateway.
