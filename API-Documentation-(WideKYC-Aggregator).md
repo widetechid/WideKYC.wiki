@@ -134,7 +134,7 @@ Response:<br/>
     "statusCode": "ERROR",
     "responseStatusDetails": [
         {
-            "description": "Service is not activated. Please Check Available Service in Manage Service Menu",
+            "description": "Product is not activated. Please Check Available Products in Manage Product Menu",
             "type": "Exception"
         }
     ]
@@ -188,7 +188,7 @@ Response:<br/>
     "statusCode": "ERROR",
     "responseStatusDetails": [
         {
-            "description": "Service is not activated yet by Admin",
+            "description": "Product is not activated yet by Admin",
             "type": "Exception"
         }
     ]
