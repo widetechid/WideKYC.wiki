@@ -7,27 +7,27 @@ This wiki contains API Documentation for WideKYC Open API
 &nbsp;&nbsp;&nbsp;[1.3. Request Body](#liveness-detection-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[1.4. Sample Data](#liveness-detection-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.1. Successful](#liveness-detection-successful)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.2. Service is Not Activated](#liveness-detection-service-is-not-activated)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.2. Product is Not Activated](#liveness-detection-product-is-not-activated)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.3. Has Exceeded Subscription Quota](#liveness-detection-has-exceeded-subscription-quota)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.4. Finance Administrator Has Not Approved the Service Request](#liveness-detection-finance-administrator-has-not-approved-the-service-request)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.4. Finance Administrator Has Not Approved the Product Request](#liveness-detection-finance-administrator-has-not-approved-the-product-request)<br/>
 [2. ID Recognize](#2-id-recognize)<br/>
 &nbsp;&nbsp;&nbsp;[2.1. URL](#id-recognize-URL)<br/>
 &nbsp;&nbsp;&nbsp;[2.2. Request Header](#id-recognize-request-header)<br/>
 &nbsp;&nbsp;&nbsp;[2.3. Request Body](#id-recognize-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[2.4. Sample Data](#id-recognize-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.1. Successful](#id-recognize-successful)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2. Service is Not Activated](#id-recognize-service-is-not-activated)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2. Product is Not Activated](#id-recognize-product-is-not-activated)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.3. Has Exceeded Subscription Quota](#id-recognize-has-exceeded-subscription-quota)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.4. Finance Administrator Has Not Approved the Service Request](#id-recognize-finance-administrator-has-not-approved-the-service-request)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.4. Finance Administrator Has Not Approved the Product Request](#id-recognize-finance-administrator-has-not-approved-the-product-request)<br/>
 [3. ID Validation](#3-id-validation)<br/>
 &nbsp;&nbsp;&nbsp;[3.1. URL](#id-validation-URL)<br/>
 &nbsp;&nbsp;&nbsp;[3.2. Request Header](#id-validation-request-header)<br/>
 &nbsp;&nbsp;&nbsp;[3.3. Request Body](#id-validation-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[3.4. Sample Data](#id-validation-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.1. Successful](#id-validation-successful)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.2. Service is Not Activated](#id-validation-service-is-not-activated)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.2. Product is Not Activated](#id-validation-product-is-not-activated)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.3. Has Exceeded Subscription Quota](#id-validation-has-exceeded-subscription-quota)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.4. Finance Administrator Has Not Approved the Service Request](#id-validation-finance-administrator-has-not-approved-the-service-request)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.4. Finance Administrator Has Not Approved the Product Request](#id-validation-finance-administrator-has-not-approved-the-product-request)<br/>
 [General Error Response](#general-error-response)<br/>
 
 # 1. Liveness Detection
@@ -79,7 +79,7 @@ Status Code:<br/>
 200
 ```
 
-### 1.4.2. Service is Not Activated <a name="liveness-detection-service-is-not-activated"></a>
+### 1.4.2. Product is Not Activated <a name="liveness-detection-product-is-not-activated"></a>
 Request:<br/>
 ```json
 {
@@ -129,7 +129,7 @@ Status Code:<br/>
 ```json
 200
 ```
-### 1.4.4. Finance Administrator Has Not Approved the Service Request <a name="liveness-detection-finance-administrator-has-not-approved-the-service-request"></a>
+### 1.4.4. Finance Administrator Has Not Approved the Product Request <a name="liveness-detection-finance-administrator-has-not-approved-the-product-request"></a>
 Request:<br/>
 ```json
 {
@@ -218,7 +218,7 @@ Status Code:<br/>
 ```json
 200
 ```
-### 2.4.2. Service is Not Activated <a name="id-recognize-service-is-not-activated"></a>
+### 2.4.2. Product is Not Activated <a name="id-recognize-product-is-not-activated"></a>
 Request:<br/>
 ```json
 {
@@ -273,7 +273,7 @@ Status Code:<br/>
 ```json
 200
 ```
-### 2.4.4. Finance Administrator Has Not Approved the Service Request <a name="id-recognize-finance-administrator-has-not-approved-the-service-request"></a>
+### 2.4.4. Finance Administrator Has Not Approved the Product Request <a name="id-recognize-finance-administrator-has-not-approved-the-product-request"></a>
 Request:<br/>
 ```json
 {
@@ -362,7 +362,7 @@ Status Code:<br/>
 ```json
 200
 ```
-### 3.4.2. Service is Not Activated <a name="id-validation-service-is-not-activated"></a>
+### 3.4.2. Product is Not Activated <a name="id-validation-product-is-not-activated"></a>
 Request:<br/>
 ```json
 {
@@ -425,7 +425,7 @@ Status Code:<br/>
 ```json
 200
 ```
-### 3.4.4. Finance Administrator Has Not Approved the Service Request <a name="id-validation-finance-administrator-has-not-approved-the-service-request"></a>
+### 3.4.4. Finance Administrator Has Not Approved the Product Request <a name="id-validation-finance-administrator-has-not-approved-the-product-request"></a>
 Request:<br/>
 ```json
 {
