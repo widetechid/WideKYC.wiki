@@ -31,7 +31,7 @@ Every merchant must have merchant server that will send data to merchant app and
 ## 1.1. URL <a name="initialize-to-merchant-url"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
-| POST                 | [server-url]/initMerchant |  
+| POST                 | &lt;server-url&gt;/initMerchant |  
 ## 1.2. Request Header <a name="initialize-to-merchant-request-header"></a>
 N/A
 ## 1.3. Request Body <a name="initialize-to-merchant-request-body"></a>
@@ -73,7 +73,7 @@ After merchant app has initialized request to merchant server then merchant serv
 ## 2.1. URL <a name="initialize-to-widekycgateway-URL"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
-| POST                 | [server-url]/api/initialize |  
+| POST                 | &lt;server-url&gt;/api/initialize |  
 ## 2.2. Request Header <a name="initialize-to-widekycgateway-request-header"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
@@ -204,7 +204,7 @@ After product has finished to be used, the result will be checked. Merchant serv
 ## 3.1. URL <a name="check-result-URL"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
-| POST                 | [server-url]/api/checkResult |  
+| POST                 | &lt;server-url&gt;/api/checkResult |  
 ## 3.2. Request Header <a name="check-result-request-header"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
