@@ -8,15 +8,15 @@ This wiki contains API Documentation for WideKYC Aggregator
 &nbsp;&nbsp;&nbsp;[1.3. Request Body](#initialize-to-merchant-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[1.4. Sample Data](#initialize-to-merchant-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.1. Successful](#initialize-to-merchant-successful)<br/>
-[2. Initialize to PrismaGateway](#2-initialize-to-prismagateway)<br/>
-&nbsp;&nbsp;&nbsp;[2.1. URL](#initialize-to-prismagateway-URL)<br/>
-&nbsp;&nbsp;&nbsp;[2.2. Request Header](#initialize-to-prismagateway-request-header)<br/>
-&nbsp;&nbsp;&nbsp;[2.3. Request Body](#initialize-to-prismagateway-request-body)<br/>
-&nbsp;&nbsp;&nbsp;[2.4. Sample Data](#initialize-to-prismagateway-sample-data)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.1. Successful](#initialize-to-prismagateway-successful)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2. Service is Not Activated](#initialize-to-prismagateway-service-is-not-activated)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.3. Has Exceeded Subscription Quota](#initialize-to-prismagateway-has-exceeded-subscription-quota)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.4. Finance Administrator Has Not Approved the Service Request](#initialize-to-prismagateway-finance-administrator-has-not-approved-the-service-request)<br/>
+[2. Initialize to WideKYC Gateway](#2-initialize-to-widekycgateway)<br/>
+&nbsp;&nbsp;&nbsp;[2.1. URL](#initialize-to-widekycgateway-URL)<br/>
+&nbsp;&nbsp;&nbsp;[2.2. Request Header](#initialize-to-widekycgateway-request-header)<br/>
+&nbsp;&nbsp;&nbsp;[2.3. Request Body](#initialize-to-widekycgateway-request-body)<br/>
+&nbsp;&nbsp;&nbsp;[2.4. Sample Data](#initialize-to-widekycgateway-sample-data)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.1. Successful](#initialize-to-widekycgateway-successful)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2. Service is Not Activated](#initialize-to-widekycgateway-service-is-not-activated)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.3. Has Exceeded Subscription Quota](#initialize-to-widekycgateway-has-exceeded-subscription-quota)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.4. Finance Administrator Has Not Approved the Service Request](#initialize-to-widekycgateway-finance-administrator-has-not-approved-the-service-request)<br/>
 [3. Check Result](#3-check-result)<br/>
 &nbsp;&nbsp;&nbsp;[3.1. URL](#check-result-URL)<br/>
 &nbsp;&nbsp;&nbsp;[3.2. Request Header](#check-result-request-header)<br/>
@@ -27,11 +27,11 @@ This wiki contains API Documentation for WideKYC Aggregator
 [General Error Response](#general-error-response)<br/>
 
 # 1. Initialize to Merchant Server (Customized by Merchant) <a name="1-initialize-to-merchant-server-customized-by-merchant"></a>
-Every merchant must have merchant server that will send data to merchant app and PrismaGateway. Merchant server must have an API that will be used by merchant app to initialize request. The URL, request, and response are defined by merchant. Below is the provided example that later can be customized by merchant based on their requirements.
+Every merchant must have merchant server that will send data to merchant app and WideKYC Gateway. Merchant server must have an API that will be used by merchant app to initialize request. The URL, request, and response are defined by merchant. Below is the provided example that later can be customized by merchant based on their requirements.
 ## 1.1. URL <a name="initialize-to-merchant-url"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
-| POST                 | http://34.101.86.149:8081/initMerchant |  
+| POST                 | [server-url]/initMerchant |  
 ## 1.2. Request Header <a name="initialize-to-merchant-request-header"></a>
 N/A
 ## 1.3. Request Body <a name="initialize-to-merchant-request-body"></a>
@@ -68,18 +68,18 @@ Status Code:<br/>
 ```json
 200
 ```
-# 2. Initialize to PrismaGateway
-After merchant app has initialized request to merchant server then merchant server will process the request to PrismaGateway.
-## 2.1. URL <a name="initialize-to-prismagateway-URL"></a>
+# 2. Initialize to WideKYC Gateway
+After merchant app has initialized request to merchant server then merchant server will process the request to WideKYC Gateway.
+## 2.1. URL <a name="initialize-to-widekycgateway-URL"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
-| POST                 | http://34.101.86.149:9090/api/initialize |  
-## 2.2. Request Header <a name="initialize-to-prismagateway-request-header"></a>
+| POST                 | [server-url]/api/initialize |  
+## 2.2. Request Header <a name="initialize-to-widekycgateway-request-header"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | token           | String          |  Yes    |Access token of each merchant. Access token can be obtained from portal after merchant has registered to portal and has been approved by Finance Administrator |
 | Content-Type    | String          |  Yes    |Content type of the request. Fill the value with “application/json” |
-## 2.3. Request Body <a name="initialize-to-prismagateway-request-body"></a>
+## 2.3. Request Body <a name="initialize-to-widekycgateway-request-body"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
 | product         | Integer         |  Yes    |Product code. Available values:<br/>00 = Liveness Detection<br/>01 = ID Recognize<br/>02 = ID Validation |
@@ -87,8 +87,8 @@ After merchant app has initialized request to merchant server then merchant serv
 | metaInfo        | String          |  Yes    |Device meta info |
 | channel        | String          |  No    |Channel where the request is coming from |
 | transactionRefNo        | String          |  Yes    | Transaction reference number that is generated by merchant server |
-## 2.4. Sample Data <a name="initialize-to-prismagateway-sample-data"></a>
-### 2.4.1. Successful <a name="initialize-to-prismagateway-successful"></a>
+## 2.4. Sample Data <a name="initialize-to-widekycgateway-sample-data"></a>
+### 2.4.1. Successful <a name="initialize-to-widekycgateway-successful"></a>
 Request:<br/>
 ```json
 {
@@ -117,7 +117,7 @@ Status Code:<br/>
 200
 ```
 
-### 2.4.2. Service is Not Activated <a name="initialize-to-prismagateway-service-is-not-activated"></a>
+### 2.4.2. Service is Not Activated <a name="initialize-to-widekycgateway-service-is-not-activated"></a>
 Request:<br/>
 ```json
 {
@@ -144,7 +144,7 @@ Status Code:<br/>
 ```json
 200
 ```
-### 2.4.3. Has Exceeded Subscription Quota <a name="initialize-to-prismagateway-has-exceeded-subscription-quota"></a>
+### 2.4.3. Has Exceeded Subscription Quota <a name="initialize-to-widekycgateway-has-exceeded-subscription-quota"></a>
 Request:<br/>
 ```json
 {
@@ -171,7 +171,7 @@ Status Code:<br/>
 ```json
 200
 ```
-### 2.4.4. Finance Administrator Has Not Approved the Service Request <a name="initialize-to-prismagateway-finance-administrator-has-not-approved-the-service-request"></a>
+### 2.4.4. Finance Administrator Has Not Approved the Service Request <a name="initialize-to-widekycgateway-finance-administrator-has-not-approved-the-service-request"></a>
 Request:<br/>
 ```json
 {
@@ -200,11 +200,11 @@ Status Code:<br/>
 ```
 
 # 3. Check Result
-After product has finished to be used, the result will be checked. Merchant server will send the request to PrismaGateway. Before consuming this API, make sure WideKYC SDK has been started/launched.
+After product has finished to be used, the result will be checked. Merchant server will send the request to WideKYC Gateway. Before consuming this API, make sure WideKYC SDK has been started/launched.
 ## 3.1. URL <a name="check-result-URL"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
-| POST                 | http://34.101.86.149:9090/api/checkResult |  
+| POST                 | [server-url]/api/checkResult |  
 ## 3.2. Request Header <a name="check-result-request-header"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
@@ -213,7 +213,7 @@ After product has finished to be used, the result will be checked. Merchant serv
 ## 3.3. Request Body <a name="check-result-request-body"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
-| trxId           | String          |  Yes    |Transaction ID to process the product that is generated by PrismaGateway |
+| trxId           | String          |  Yes    |Transaction ID to process the product that is generated by WideKYC Gateway |
 ## 3.4. Sample Data <a name="check-result-sample-data"></a>
 ### 3.4.1. Successful <a name="check-result-successful"></a>
 Request:<br/>
