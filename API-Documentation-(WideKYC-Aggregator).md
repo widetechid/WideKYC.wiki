@@ -24,6 +24,8 @@ This wiki contains API Documentation for WideKYC Aggregator
 &nbsp;&nbsp;&nbsp;[3.4. Sample Data](#check-result-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.1. Successful](#check-result-successful)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.4.2. Trx ID Has Exceeded Expiration Time](#check-result-service-is-expired)<br/>
+[General Error Response](#general-error-response)<br/>
+
 # 1. Initialize to Merchant Server (Customized by Merchant) <a name="1-initialize-to-merchant-server-customized-by-merchant"></a>
 Every merchant must have merchant server that will send data to merchant app and PrismaGateway. Merchant server must have an API that will be used by merchant app to initialize request. The URL, request, and response are defined by merchant. Below is the provided example that later can be customized by merchant based on their requirements.
 ## 1.1. URL <a name="initialize-to-merchant-url"></a>
@@ -276,4 +278,18 @@ Status Code:<br/>
 200
 ```
 
+# General Error Response
+WideKYC uses HTTP status code to indicate error status. The details of the status codes and their descriptions can be seen below:
+| Status Code       | Description       | 
+| :----------------: |------------------|
+| 200                 | OK – Response is either successful or not successful while throwing exception. |  
+| 401                 | Unauthorized – Client does not have authorization to consume WideKYC’s API. |  
+| 404                 | Not Found – URL is not available. |  
+| 500                 | Internal Server Error – Something went wrong on the server. Please contact support. |  
+| 503                 | Service Unavailable – Server cannot handle request temporarily due to maintenance or overload. |  
+| 504                 | Gateway Timeout – Server that acts as gateway or proxy did not receive response in time from the upstream server. | 
 
+If the status code is 200, parameter statusCode is always included in the response body to show if the response is success or error.
+| Parameter       | Description       | 
+| :----------------: |------------------|
+| statusCode                 | If the value is SUCCESSFUL then the response is success. If the value is ERROR then the response is error. | 
