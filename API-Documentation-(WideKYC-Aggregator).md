@@ -279,7 +279,7 @@ Status Code:<br/>
 ```
 
 # General Error Response
-WideKYC uses HTTP status code to indicate error status. The details of the status codes and their descriptions can be seen below:
+WideKYC uses HTTP status code to indicate the error status. The details of the status codes and their descriptions can be seen below:
 | Status Code       | Description       | 
 | :----------------: |------------------|
 | 200                 | OK – Response is either successful or not successful while throwing exception. |  
