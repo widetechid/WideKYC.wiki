@@ -289,7 +289,7 @@ WideKYC uses HTTP status code to indicate error status. The details of the statu
 | 503                 | Service Unavailable – Server cannot handle request temporarily due to maintenance or overload. |  
 | 504                 | Gateway Timeout – Server that acts as gateway or proxy did not receive response in time from the upstream server. | 
 
-If the status code is 200, parameter statusCode is always included in the response body to show if the response is success or error.
+If the status code is 200, parameter <code>statusCode</code> is always included in the response body to show whether the response is successful or error.
 | Parameter       | Description       | 
 | :----------------: |------------------|
-| statusCode                 | If the value is SUCCESSFUL then the response is success. If the value is ERROR then the response is error. | 
+| <code>statusCode</code>                 | If the value is SUCCESSFUL then the response is success. If the value is ERROR then the response is error. | 
