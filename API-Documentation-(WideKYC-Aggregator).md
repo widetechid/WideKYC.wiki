@@ -14,9 +14,9 @@ This wiki contains API Documentation for WideKYC Aggregator
 &nbsp;&nbsp;&nbsp;[2.3. Request Body](#initialize-to-widekycgateway-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[2.4. Sample Data](#initialize-to-widekycgateway-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.1. Successful](#initialize-to-widekycgateway-successful)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2. Service is Not Activated](#initialize-to-widekycgateway-service-is-not-activated)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2. Product is Not Activated](#initialize-to-widekycgateway-product-is-not-activated)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.3. Has Exceeded Subscription Quota](#initialize-to-widekycgateway-has-exceeded-subscription-quota)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.4. Finance Administrator Has Not Approved the Service Request](#initialize-to-widekycgateway-finance-administrator-has-not-approved-the-service-request)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.4. Finance Administrator Has Not Approved the Product Request](#initialize-to-widekycgateway-finance-administrator-has-not-approved-the-product-request)<br/>
 [3. Check Result](#3-check-result)<br/>
 &nbsp;&nbsp;&nbsp;[3.1. URL](#check-result-URL)<br/>
 &nbsp;&nbsp;&nbsp;[3.2. Request Header](#check-result-request-header)<br/>
@@ -117,7 +117,7 @@ Status Code:<br/>
 200
 ```
 
-### 2.4.2. Service is Not Activated <a name="initialize-to-widekycgateway-service-is-not-activated"></a>
+### 2.4.2. Product is Not Activated <a name="initialize-to-widekycgateway-product-is-not-activated"></a>
 Request:<br/>
 ```json
 {
@@ -171,7 +171,7 @@ Status Code:<br/>
 ```json
 200
 ```
-### 2.4.4. Finance Administrator Has Not Approved the Service Request <a name="initialize-to-widekycgateway-finance-administrator-has-not-approved-the-service-request"></a>
+### 2.4.4. Finance Administrator Has Not Approved the Product Request <a name="initialize-to-widekycgateway-finance-administrator-has-not-approved-the-product-request"></a>
 Request:<br/>
 ```json
 {
