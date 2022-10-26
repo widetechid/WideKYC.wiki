@@ -8,15 +8,15 @@ This wiki contains API Documentation for WideKYC Aggregator
 &nbsp;&nbsp;&nbsp;[1.3. Request Body](#initialize-to-merchant-request-body)<br/>
 &nbsp;&nbsp;&nbsp;[1.4. Sample Data](#initialize-to-merchant-sample-data)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.4.1. Successful](#initialize-to-merchant-successful)<br/>
-[2. Initialize to WideKYC Gateway](#2-initialize-to-widekycgateway)<br/>
-&nbsp;&nbsp;&nbsp;[2.1. URL](#initialize-to-widekycgateway-URL)<br/>
-&nbsp;&nbsp;&nbsp;[2.2. Request Header](#initialize-to-widekycgateway-request-header)<br/>
-&nbsp;&nbsp;&nbsp;[2.3. Request Body](#initialize-to-widekycgateway-request-body)<br/>
-&nbsp;&nbsp;&nbsp;[2.4. Sample Data](#initialize-to-widekycgateway-sample-data)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.1. Successful](#initialize-to-widekycgateway-successful)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2. Product is Not Activated](#initialize-to-widekycgateway-product-is-not-activated)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.3. Has Exceeded Subscription Quota](#initialize-to-widekycgateway-has-exceeded-subscription-quota)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.4. Finance Administrator Has Not Approved the Product Request](#initialize-to-widekycgateway-finance-administrator-has-not-approved-the-product-request)<br/>
+[2. Initialize to WideKYC Gateway](#2-initialize-to-widekyc-gateway)<br/>
+&nbsp;&nbsp;&nbsp;[2.1. URL](#initialize-to-widekyc-gateway-URL)<br/>
+&nbsp;&nbsp;&nbsp;[2.2. Request Header](#initialize-to-widekyc-gateway-request-header)<br/>
+&nbsp;&nbsp;&nbsp;[2.3. Request Body](#initialize-to-widekyc-gateway-request-body)<br/>
+&nbsp;&nbsp;&nbsp;[2.4. Sample Data](#initialize-to-widekyc-gateway-sample-data)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.1. Successful](#initialize-to-widekyc-gateway-successful)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.2. Product is Not Activated](#initialize-to-widekyc-gateway-product-is-not-activated)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.3. Has Exceeded Subscription Quota](#initialize-to-widekyc-gateway-has-exceeded-subscription-quota)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.4.4. Finance Administrator Has Not Approved the Product Request](#initialize-to-widekyc-gateway-finance-administrator-has-not-approved-the-product-request)<br/>
 [3. Check Result](#3-check-result)<br/>
 &nbsp;&nbsp;&nbsp;[3.1. URL](#check-result-URL)<br/>
 &nbsp;&nbsp;&nbsp;[3.2. Request Header](#check-result-request-header)<br/>
