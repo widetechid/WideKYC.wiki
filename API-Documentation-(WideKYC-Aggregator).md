@@ -200,7 +200,7 @@ Status Code:<br/>
 ```
 
 # 3. Check Result
-After product has finished to be used, the result will be checked. Merchant server will send the request to WideKYC Gateway. Before consuming this API, make sure WideKYC SDK has been started/launched.
+After the product has finished to be used, the result will be checked. Merchant server will send the request to WideKYC Gateway. Before consuming this API, make sure WideKYC SDK has been started/launched.
 ## 3.1. URL <a name="check-result-URL"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
