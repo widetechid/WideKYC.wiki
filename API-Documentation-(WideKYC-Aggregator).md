@@ -75,7 +75,7 @@ After merchant app has initialized request to merchant server then merchant serv
 ## 2.2. Request Header <a name="initialize-to-prismagateway-request-header"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
-| token           | String          |  Yes    |Access token of each merchant. Access token can be obtained from portal after merchant has registered to portal and approved by finance |
+| token           | String          |  Yes    |Access token of each merchant. Access token can be obtained from portal after merchant has registered to portal and has been approved by Finance Administrator |
 | Content-Type    | String          |  Yes    |Content type of the request. Fill the value with “application/json” |
 ## 2.3. Request Body <a name="initialize-to-prismagateway-request-body"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
@@ -206,7 +206,7 @@ After product has finished to be used, the result will be checked. Merchant serv
 ## 3.2. Request Header <a name="check-result-request-header"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
 | :-------------: |:---------------:|:-------:|------------------------------------------------------------------|
-| token           | String          |  Yes    |Access token of each merchant. Access token can be obtained from portal after merchant has registered to portal and approved by finance |
+| token           | String          |  Yes    |Access token of each merchant. Access token can be obtained from portal after merchant has registered to portal and has been approved by Finance Administrator |
 | Content-Type    | String          |  Yes    |Content type of the request. Fill the value with “application/json” |
 ## 3.3. Request Body <a name="check-result-request-body"></a>
 | Parameter       | Data Type       | Required| Description                                                      |
