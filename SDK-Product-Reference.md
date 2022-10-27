@@ -1,4 +1,4 @@
-This wiki contains API References of WideKYC SDK
+This wiki contains Product References of WideKYC SDK
 
 # Contents
 
