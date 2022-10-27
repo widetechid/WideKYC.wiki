@@ -9,7 +9,7 @@
 - [WideKYC Open API](API-Documentation-(WideKYC-Open-API))
 
 **References**
-- [SDK Product Reference](SDK-Product-Reference)
+- [Product Reference](Product-Reference)
 - [SDK Reference (Android)](SDK-Reference-(Android))
 - [SDK Reference (iOS)](SDK-Reference-(iOS))
 
