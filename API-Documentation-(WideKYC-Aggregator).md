@@ -218,7 +218,8 @@ After the product has finished to be used, the result will be checked. Merchant 
 ### 3.4.1. Successful <a name="check-result-successful"></a>
 Request:<br/>
 ```json
-{  "trxId":"NDExMjcxY2YtMDdlOC00YzhlLTlkYjctNjQyYjRiZTkyM2FhLjIwMjIxMDI3MTAzNTAxNDgxMA=="
+{  
+    "trxId":"NDExMjcxY2YtMDdlOC00YzhlLTlkYjctNjQyYjRiZTkyM2FhLjIwMjIxMDI3MTAzNTAxNDgxMA=="
 }
 
 ```
@@ -251,7 +252,8 @@ Status Code:<br/>
 ### 3.4.2. Trx ID Has Exceeded Expiration Time <a name="check-result-service-is-expired"></a>
 Request:<br/>
 ```json
-{  "trxId":"ZDNjZDIyMWEtYWVhMy00YjA3LThlOWQtZjI0ZTZhMWMzYWI1LjIwMjIwNzA3MTMxNjAwOTg5Mw=="
+{  
+    "trxId":"ZDNjZDIyMWEtYWVhMy00YjA3LThlOWQtZjI0ZTZhMWMzYWI1LjIwMjIwNzA3MTMxNjAwOTg5Mw=="
 }
 
 ```
