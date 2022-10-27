@@ -5,8 +5,8 @@
 - [Merchant Server Integration Process](Merchant-Server-Integration-Process)
 
 **API Documentation**
-- [API Documentation (WideKYC Aggregator)](API-Documentation-(WideKYC-Aggregator))
-- [API Documentation (WideKYC Open API)](API-Documentation-(WideKYC-Open-API))
+- [WideKYC Aggregator](API-Documentation-(WideKYC-Aggregator))
+- [WideKYC Open API](API-Documentation-(WideKYC-Open-API))
 
 **References**
 - [SDK API Reference](SDK-API-Reference)
