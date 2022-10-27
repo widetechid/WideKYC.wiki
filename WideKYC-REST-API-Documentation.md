@@ -1,4 +1,4 @@
-This wiki contains API Documentation for WideKYC Open API
+This wiki contains API Documentation for WideKYC REST API
 # Contents
 
 [1. Liveness Detection](#1-liveness-detection)<br/>
@@ -31,7 +31,7 @@ This wiki contains API Documentation for WideKYC Open API
 [General Error Response](#general-error-response)<br/>
 
 # 1. Liveness Detection
-By using this open API, merchant server will send the request regarding liveness detection of selfie photo to WideKYC Gateway.
+By using this API, merchant server will send the request regarding liveness detection of selfie photo to WideKYC Gateway.
 ## 1.1. URL <a name="liveness-detection-url"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
@@ -158,7 +158,7 @@ Status Code:<br/>
 ```
 
 # 2. ID Recognize
-By using this open API, merchant server will send the request regarding Optical Character Recognition (OCR) of eKTP to WideKYC Gateway.
+By using this API, merchant server will send the request regarding Optical Character Recognition (OCR) of eKTP to WideKYC Gateway.
 ## 2.1. URL <a name="id-recognize-url"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
@@ -301,7 +301,7 @@ Status Code:<br/>
 200
 ```
 # 3. ID Validation
-By using this open API, merchant server will send the request regarding ID validation by Dukcapil (Population and Civil Registration Agency) to WideKYC Gateway.
+By using this API, merchant server will send the request regarding ID validation by Dukcapil (Population and Civil Registration Agency) to WideKYC Gateway.
 ## 3.1. URL <a name="id-validation-url"></a>
 | Method       | URL       | 
 | :----------------: |:------------------:|
