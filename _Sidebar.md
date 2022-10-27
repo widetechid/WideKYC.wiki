@@ -6,7 +6,7 @@
 
 **API Documentation**
 - [Merchant Specific API](Merchant-Specific-API)
-- [WideKYC API](WideKYC-REST-API)
+- [WideKYC API](WideKYC-API)
 
 **References**
 - [Product Reference](Product-Reference)
