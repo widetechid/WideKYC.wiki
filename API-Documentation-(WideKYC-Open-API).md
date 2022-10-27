@@ -471,4 +471,4 @@ WideKYC uses HTTP status code to indicate the error status. The details of the s
 If the status code is 200, parameter <code>statusCode</code> is always included in the response body to show whether the response is successful or error.
 | Parameter       | Description       | 
 | :----------------: |------------------|
-| <code>statusCode</code>                 | If the value is SUCCESSFUL then the response is success. If the value is ERROR then the response is error. | 
+| <code>statusCode</code>                 | If the value is SUCCESSFUL then the response is successful. If the value is ERROR then the response is error. | 
