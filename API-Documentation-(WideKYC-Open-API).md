@@ -53,6 +53,8 @@ Request:<br/>
 {
     "transactionRefNo" : "3322873",
     "selfie_image": "<Base64>"
+}
+
 ```
 Response:<br/>
 ```json
