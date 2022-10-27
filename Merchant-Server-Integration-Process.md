@@ -17,8 +17,9 @@ To deploy this simple merchant server, you will need the following requirements:
 ### Merchant Server Integration
 
 **1. Update HttpURLConnection.java file**
-a. replace `<widekyc_server_url>` with WideKYC API server URL provided on the client portal
-b. replace `<client_token>` with the token provided on the client portal
+
+* replace `<widekyc_server_url>` with WideKYC API server URL provided on the client portal
+* replace `<client_token>` with the token provided on the client portal
 
 **2. Build the Server**
 Build merchant-server example by running the command 
