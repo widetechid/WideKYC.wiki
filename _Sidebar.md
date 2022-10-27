@@ -4,6 +4,10 @@
 - [SDK Integration Process](SDK-Integration-Process)
 - [Merchant Server Integration Process](Merchant-Server-Integration-Process)
 
+**API Documentation**
+- [API Documentation (WideKYC Open API)](API-Documentation-WideKYC-Open-API)
+- [API Documentation (WideKYC Aggregator)](API-Documentation-WideKYC-Aggregator)
+
 **References**
 - [SDK API Reference](SDK-API-Reference)
 - [SDK Reference (Android)](SDK-Reference-(Android))
