@@ -6,7 +6,7 @@
 
 **API Documentation**
 - [API Documentation (WideKYC Open API)](API-Documentation-(WideKYC-Open-API))
-- [API Documentation (WideKYC Aggregator)](API-Documentation-WideKYC-Aggregator)
+- [API Documentation (WideKYC Aggregator)](API-Documentation-(WideKYC-Aggregator))
 
 **References**
 - [SDK API Reference](SDK-API-Reference)
