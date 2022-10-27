@@ -1,4 +1,4 @@
-This wiki contains API Documentation for WideKYC Aggregator
+This wiki contains API Documentation for Merchant-Specific API
 
 # Contents
 
