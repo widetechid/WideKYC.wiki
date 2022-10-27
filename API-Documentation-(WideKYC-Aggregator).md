@@ -218,7 +218,7 @@ After the product has finished to be used, the result will be checked. Merchant 
 ### 3.4.1. Successful <a name="check-result-successful"></a>
 Request:<br/>
 ```json
-{  "trxId":"YzllNzcwZjctNWMzMy00Nzk3LTgwNTUtYzA4N2YwNzYzODcwLjIwMjIxMDI2MTEwNzAxNDY5MA=="
+{  "trxId":"NDExMjcxY2YtMDdlOC00YzhlLTlkYjctNjQyYjRiZTkyM2FhLjIwMjIxMDI3MTAzNTAxNDgxMA=="
 }
 
 ```
@@ -228,20 +228,15 @@ Response:<br/>
     "statusCode": "SUCCESSFUL",
     "content": {
         "result": {
-            "timestamp": "2022-10-26 11:07:36.0",
+            "timestamp": "2022-10-27 10:37:50.542",
             "status": 200,
-            "errors": {
-                "identity_photo": "invalid"
-            },
+            "errors": "",
+            "message": "success",
             "data": {
-                "name": true,
-                "birthdate": true,
-                "birthplace": true,
-                "address": "JL. S*L*M*T, P*R*M*H*N R*NC*B*L* N*. 41",
-                "selfie_photo": 78.6
+                "result": true
             },
-            "ref_id": "202210261107014690",
-            "transactionRefNo": "1166"
+            "ref_id": "202210271035014810",
+            "transactionRefNo": "11111"
         }
     }
 }
