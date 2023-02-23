@@ -63,9 +63,9 @@ Response:<br/>
     "content": {
         "result": {
             "timestamp": "2022-10-25 10:50:54.697",
-            "status": 200,
-            "errors": "",
             "message": "success",
+            "status": 200,
+            "errors": {},
             "data": {
                 "result": true
             },
@@ -189,6 +189,7 @@ Response:<br/>
     "content": {
         "result": {
             "timestamp": "2022-10-25 10:56:40.914",
+            "message": "success",
             "status": 200,
             "errors": {},
             "data": {
