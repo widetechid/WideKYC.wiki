@@ -62,15 +62,11 @@ Response:<br/>
     "statusCode": "SUCCESSFUL",
     "content": {
         "result": {
-            "timestamp": "2022-10-25 10:50:54.697",
-            "message": "success",
-            "status": 200,
-            "errors": {},
-            "data": {
-                "result": true
-            },
-            "ref_id": "202210251050014594",
-            "cust_ref_no": "3322873"
+            "status": "success",
+            "result": "True",
+            "trx_id": "202303291030019483",
+            "ref_id": "1234567890",
+            "timestamp": 1680060646134
         }
     }
 }
@@ -188,30 +184,29 @@ Response:<br/>
     "statusCode": "SUCCESSFUL",
     "content": {
         "result": {
-            "timestamp": "2022-10-25 10:56:40.914",
-            "message": "success",
-            "status": 200,
-            "errors": {},
+            "status": "success",
+            "result": "True",
             "data": {
-                "nik": "3203012503770011",
-                "nama": "GUOHUI CHEN",
-                "tempat_lahir": "FUJIAN",
+                "nik": "3671121401010004",
+                "nama": "Yu Andi Chen",
+                "tempat_lahir": "Fujian",
                 "tanggal_lahir": "25-03-1977",
                 "jenis_kelamin": "LAKI-LAKI",
-                "gol_darah": "O",
-                "alamat": "JL SELAMET PERUMAHAN RANCABALI",
-                "rt/rw": "002/004",
-                "kelurahan/desa": "MUKA",
-                "kecamatan": "CIANJUR",
+                "gol_darah": "-",
+                "alamat": "JL. S*L*M*T, P*R*M*H*N R*NC*B*L* N*. 41",
+                "rt/rw": "001/009",
+                "kelurahan/desa": "KARANG TENGAH",
+                "kecamatan": "KARANG TENGAH",
                 "agama": "KRISTEN",
-                "status_perkawinan": "KAWIN",
-                "pekerjaan": "PEGAWAI SWASTA",
-                "kewarganegaraan": "INDONESIA",
-                "provinsi": "Jawa BARAT",
-                "kota": "CIANJUR"
+                "status_perkawinan": "BELUM KAWIN",
+                "pekerjaan": "PELAJAR / MAHASISWA",
+                "kewarganegaraan": "WNI",
+                "provinsi": "BANTEN",
+                "kota": "KOTA TANGERANG"
             },
-            "ref_id": "202210251056014595",
-            "cust_ref_no": "4222873"
+            "trx_id": "202303291031019484",
+            "ref_id": "1234567890",
+            "timestamp": 1680060716281
         }
     }
 }
@@ -342,20 +337,18 @@ Response:<br/>
     "statusCode": "SUCCESSFUL",
     "content": {
         "result": {
-            "timestamp": "2022-10-25 10:59:12.914",
-            "status": 200,
-            "errors": {
-                "identity_photo": "invalid"
-            },
+            "status": success,
             "data": {
-                "name": true,
-                "birthdate": true,
-                "birthplace": true,
-                "address": "JL. S*L*M*T, P*R*M*H*N R*NC*B*L* N*. 41",
-                "selfie_photo": 78.6
+                "nik": true,
+                "full_name": true,
+                "birth_date": true,
+                "birth_place": true,
+                "address": true,
+                "selfie_photo": 10
             },
-            "ref_id": "202210251059014596",
-            "cust_ref_no": "5102873"
+            "trx_id": "202303291031019484",
+            "ref_id": "1234567890",
+            "timestamp": 1680060716281
         }
     }
 }
