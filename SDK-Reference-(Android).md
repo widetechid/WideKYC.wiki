@@ -36,13 +36,19 @@ The WKYCConstants class is used to provide some constant values, which are used 
 | PASSIVE_LIVENESS          | String      |  Standard key that is used to represent Passive Liveness product type:`00`. |
 | ID_RECOGNIZE              | String      |  Standard key that is used to represent ID Recognize product type:`01`. |
 | ID_VALIDATION             | String      |  Standard key that is used to represent ID Validation product type:`02`. |
-| SL_PASSIVE_LIVENESS_MED   | String      |  Standard key that is used to represent Passive Liveness Medium service level:`62000`. |
-| SL_PASSIVE_LIVENESS_ADV   | String      |  Standard key that is used to represent Passive Liveness Advanced service level:`62001`. |
+| PASSPORT_RECOGNIZE              | String      |  Standard key that is used to represent ID Recognize product type:`03`. |
+| KK_RECOGNIZE              | String      |  Standard key that is used to represent ID Recognize product type:`04`. |
+| SL_PASSIVE_LIVENESS_ENT   | String      |  Standard key that is used to represent Passive Liveness Entry service level:`62000`. |
+| SL_PASSIVE_LIVENESS_MED   | String      |  Standard key that is used to represent Passive Liveness Medium service level:`62001`. |
+| SL_PASSIVE_LIVENESS_ADV   | String      |  Standard key that is used to represent Passive Liveness Advanced service level:`62002`. |
 | SL_ID_RECOGNIZE_ENT       | String      |  Standard key that is used to represent ID Recognize Entry service level:`62010`. |
 | SL_ID_RECOGNIZE_MED       | String      |  Standard key that is used to represent ID Recognize Medium service level:`62011`. |
 | SL_ID_RECOGNIZE_ADV       | String      |  Standard key that is used to represent ID Recognize Advanced service level:`62012`. |
 | SL_ID_VALIDATION_UI       | String      |  Standard key that is used to represent ID Validation UI service level:`62020`. |
 | SL_ID_VALIDATION_API      | String      |  Standard key that is used to represent ID Recognize API service level:`62021`. |
+| SL_PASSPORT_RECOGNIZE_ENT       | String      |  Standard key that is used to represent Passport Recognize Entry service level:`62030`. |
+| SL_PASSPORT_RECOGNIZE_MED       | String      |  Standard key that is used to represent Passport Recognize Medium service level:`62031`. |
+| SL_KK_RECOGNIZE_ENT       | String      |  Standard key that is used to represent Family Card Recognize Entry service level:`62040`. |
 | ID_NIK                    | String      |  Standard key that is used to represent NIK, which is used by the WKYCID.       | 
 | ID_NAME                   | String      |  Standard key that is used to represent Name, which is used by the WKYCID.       | 
 | ID_BIRTHDATE              | String      |  Standard key that is used to represent Birthdate, which is used by the WKYCID.       | 
