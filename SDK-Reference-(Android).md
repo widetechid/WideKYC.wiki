@@ -154,6 +154,15 @@ This class is an abstract description of an operation to be performed, which can
 | clientConfig   | HashMap     |  Specifies the configuration information of the merchant, including the locale, and UI config path. You can use the WKYCCOnstant class to specify the information in clientConfig, for example: `request.clientConfig.put(WKYCConstants.LOCALE, WKYCConstants.LANG_ID)`.|
 | wkycid         | WKYCID      |  Specifies the ID information that is used to start the ID Validation Product.    |
 
+**ClientConfig Parameters** 
+
+| Parameter name          | Data type     | Description                        |
+| ----------------------- |---------------| -----------------------------------|
+| WKYCConstants.LOCALE                | String  |  The preferred language to choose from UI Config (available: "en", "id.      |
+| WKYCConstants.FLAT_SURFACE_ONLY     | Boolean |  ID/Passport/Family Card Recognize assistance to only capture on a flat surface.     |
+| WKYCConstants.UI_CONFIG_PATH        | String  |  File name for UI Config.      |
+
+
 ## Methods
 _N/A_
 
